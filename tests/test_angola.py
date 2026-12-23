@@ -20,6 +20,7 @@ def test_lines_do_not_confuse_life_and_non_life():
 
 def test_reports_agree_with_printed_totals(monkeypatch):
     monkeypatch.setattr(a, "RAW", os.path.join(os.path.dirname(__file__), "..", "data", "raw"))
+    monkeypatch.setattr(a, "REF", os.path.join(os.path.dirname(__file__), "..", "reference"))
     recs = a.records()
     if not recs or not any(r["table_key"] == "arseg_lines" for r in recs):
         pytest.skip("reports not downloaded")
