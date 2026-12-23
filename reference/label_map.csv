@@ -1,0 +1,8 @@
+order,table_key,label_pattern,line_std,measure,notes
+1,*,^(TOTAL|TOTAL GERAL|TOTAL DO MERCADO)$,all_classes,,ARSEG's totals cover life and non-life together
+2,*,QUOTA|VAR(IACAO)?\.?|^%|PESO|ESTRUTURA,skip,,Percentage columns beside the money columns
+10,*,^VIDA$|^RAMO VIDA$|^SEGUROS? DE VIDA$|^VIDA \(,total,,"Ramo Vida = all life business (individual, group and credit life together)"
+11,*,^NAO VIDA$|^RAMOS? NAO VIDA$,skip,,
+12,*,^(ACIDENTES|DOENCA|SAUDE|INCENDIO|OUTROS DANOS|AUTOMOVEL|TRANSPORTES?|PETROQUIMIC|RESPONSABILIDADE|DIVERSOS|AERONAUT|MARITIM|AGRICOL|CAUCAO|CREDITO E CAUCAO|ASSISTENCIA|PERDAS|ENGENHARIA|MULTIRRISCO|ROUBO|VIAGEM|OUTROS),skip,,Non-life classes
+20,ao_market_share,^(20\d\d)$,all_classes,,Year columns of the market-share table
+21,ao_premium_by_insurer,^(20\d\d)$|^PRODU|^PR[EÉ]MIOS,all_classes,,

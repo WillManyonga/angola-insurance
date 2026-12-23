@@ -1,0 +1,12 @@
+kind,year,quarter,resolver,url,link_pattern,save_as,note
+annual_report,2022,,direct,https://www.arseg.ao/media/bbxnpe42/rm-2022-final-definitivo_07_09_23.pdf,,,Relatório do Mercado 2022
+annual_report,2019,,direct,https://www.arseg.ao/media/ch0mrr1p/relat%C3%B3rio_do-mercado-2019.pdf,,,Relatório do Mercado 2019 (with 2017-2018 comparatives)
+annual_report,2021,,page_link,https://www.arseg.ao/noticias/apresentacao-do-relatorio-do-mercado-2021/,"owa\.arseg\.ao/api/v1/public/download|arseg\.ao/media/(?!m4qfepux)[^""'?]+\.pdf",,News item; the report link is read from the page
+annual_report,2025,,page_link,https://www.arseg.ao/noticias/relatorio-de-mercado-segurador-revela-crescimento-de-21-em-2025/,"owa\.arseg\.ao/api/v1/public/download|arseg\.ao/media/(?!m4qfepux)[^""'?]+\.pdf",,News item for the 2025 report (presented 31 Aug 2026)
+quarterly_indicators,2026,2,page_link,https://www.arseg.ao/noticias/indicadores-ii-trimestre-2026/,"owa\.arseg\.ao/api/v1/public/download|arseg\.ao/media/(?!m4qfepux)[^""'?]+\.pdf",,
+quarterly_indicators,2026,1,page_link,https://www.arseg.ao/noticias/principais-indicadores-trimestrais-i-trimestre-de-2026/,"owa\.arseg\.ao/api/v1/public/download|arseg\.ao/media/(?!m4qfepux)[^""'?]+\.pdf",,
+quarterly_indicators,2025,4,page_link,https://www.arseg.ao/noticias/principais-indicadores-trimestrais-iv-trimestre-de-2025/,"owa\.arseg\.ao/api/v1/public/download|arseg\.ao/media/(?!m4qfepux)[^""'?]+\.pdf",,
+quarterly_indicators,2025,3,page_link,https://www.arseg.ao/noticias/principais-indicadores-trimestrais-iii-trimestre-2025/,"owa\.arseg\.ao/api/v1/public/download|arseg\.ao/media/(?!m4qfepux)[^""'?]+\.pdf",,
+quarterly_indicators,2024,4,page_link,https://www.arseg.ao/noticias/principais-indicadores-trimestrais-iv-trimestre-2024/,"owa\.arseg\.ao/api/v1/public/download|arseg\.ao/media/(?!m4qfepux)[^""'?]+\.pdf",,
+quarterly_indicators,2024,1,page_link,https://www.arseg.ao/noticias/indicadores-i-trimestre-2024/,"owa\.arseg\.ao/api/v1/public/download|arseg\.ao/media/(?!m4qfepux)[^""'?]+\.pdf",,
+quarterly_indicators,2023,4,page_link,https://www.arseg.ao/noticias/indicadores-iv-trimestre-2023/,"owa\.arseg\.ao/api/v1/public/download|arseg\.ao/media/(?!m4qfepux)[^""'?]+\.pdf",,

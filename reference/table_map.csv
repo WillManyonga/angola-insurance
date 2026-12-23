@@ -1,0 +1,7 @@
+order,title_pattern,source_kind,table_key,kind,layout,measure,line,unit_multiplier,notes
+1,PENS(OES|AO)|FUNDOS?|MEDIA(CAO|DORES)|CORRETAG|RECLAMA|INVESTIMENTO|RESULTADO FINANCEIRO|RESSEGURO|COMISS(OES|AO),*,skip,skip,,,,,"Pension funds, mediation, investments, reinsurance"
+10,QUOTA D[OE] MERCADO|QUOTAS? DE MERCADO,*,ao_market_share,pct,auto,market_share_pct,all_classes,,"Share of the whole market, life and non-life"
+20,PRODU[CÇ][AÃ]O POR (SEGURADORA|EMPRESA|COMPANHIA)|PR[EÉ]MIOS? (BRUTOS )?(EMITIDOS )?POR (SEGURADORA|EMPRESA)|RANKING,*,ao_premium_by_insurer,flow,auto,gross_premium,all_classes,,Premium by insurer where printed; the Vida column (if any) maps to total life via label_map
+30,QUADRO \d+\s*[-–]?\s*PRODU[CÇ][AÃ]O|PRODU[CÇ][AÃ]O POR RAMO|PR[EÉ]MIOS? (BRUTOS )?EMITIDOS POR RAMO|ESTRUTURA DA CARTEIRA,*,ao_production,flow,market_lines_by_year,gross_premium,,,Market gross direct premium by class (Kz)
+40,INDE?M?I?NIZA[CÇ](OES|AO)|CUSTOS? COM SINISTROS,*,ao_claims,flow,market_lines_by_year,claims,,,Market claims by class
+50,SINISTRALIDADE,*,ao_loss_ratio,pct,market_lines_by_year,loss_ratio_pct,,,Market loss ratio by class as printed (%)

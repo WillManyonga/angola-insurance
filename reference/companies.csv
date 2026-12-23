@@ -1,0 +1,28 @@
+company_id,display_name,stream_id,segment,status,notes
+ensa,ENSA Seguros de Angola,ensa,insurer,active,State insurer; market leader; Took part of Global Seguros' book from mid-2026: growth after that date is partly acquired
+sanlam_angola,SanlamAllianz Angola (Sanlam Angola Seguros from April 2021; formerly Saham Angola Seguros),sanlam_angola,insurer,active,Renamed from Saham Angola Seguros 29 Apr 2021; later SanlamAllianz Angola brand
+fidelidade_angola,Fidelidade Angola (formerly Universal Seguros),fidelidade_angola,insurer,active,Took part of Global Seguros' book from mid-2026: growth after that date is partly acquired
+nossa,Nossa Seguros,nossa,insurer,active,Took part of Global Seguros' book from mid-2026: growth after that date is partly acquired
+global_seguros,Global Seguros,global_seguros,insurer,revoked,"Licence revoked Feb 2026; life and non-life book split across ENSA, Nossa, Fidelidade and Mundial (authorised 18 May 2026; split not published)"
+bic_seguros,BIC Seguros,bic_seguros,insurer,active,
+stas,STAS Seguros,stas,insurer,active,
+prudencial,Prudencial Seguros,prudencial,insurer,active,
+tranquilidade_ao,Tranquilidade - Corporação Angolana de Seguros,tranquilidade_ao,insurer,active,
+bonws,Bonws Seguros,bonws,insurer,active,
+fortaleza,Fortaleza Seguros,fortaleza,insurer,active,
+mundial,A MUSE - A Mundial Seguros,mundial,insurer,active,Large credit life book linked to BPC lending; Took part of Global Seguros' book from mid-2026: growth after that date is partly acquired
+protteja,Protteja Seguros,protteja,insurer,active,
+confianca,Confiança Seguros,confianca,insurer,active,
+providencia_royal,Providência Royal Seguros,providencia_royal,insurer,revoked,Licence revoked Jun 2025
+alianca,Aliança Seguros,alianca,insurer,active,
+liberty_trevo,Liberty & Trevo (Angola),liberty_trevo,insurer,active,
+sol_seguros,Sol Seguros,sol_seguros,insurer,active,
+giant_magic,Giant Magic Seguros,giant_magic,insurer,active,
+triunfal,Triunfal Seguros,triunfal,insurer,liquidation,In liquidation from Jan 2025
+super_seguros,Super Seguros,super_seguros,insurer,unknown,
+garantia,Garantia Seguros,garantia,insurer,active,
+mandume,Mandume Seguros,mandume,insurer,unknown,
+glinn,Glinn Seguros,glinn,insurer,unknown,
+aaa_seguros,AAA Seguros,aaa_seguros,insurer,exited,
+master_seguros,Master Seguros,master_seguros,insurer,unknown,
+internacional,Internacional Seguros,internacional,insurer,unknown,

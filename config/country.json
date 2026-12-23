@@ -1,0 +1,55 @@
+{
+  "name": "Angola",
+  "iso3": "AGO",
+  "regulator": "Agência Angolana de Regulação e Supervisão de Seguros (ARSEG)",
+  "regulator_url": "https://www.arseg.ao",
+  "currency": "AOA",
+  "unit_multiplier": 1,
+  "decimal_comma": true,
+  "strict": false,
+  "highlight_company": "sanlam_angola",
+  "annual_source_preference": [
+    "annual",
+    "ytd"
+  ],
+  "notes": [
+    "ARSEG's market report gives life (Ramo Vida) premium, claims and loss ratio for the market as a whole; it does not split Vida into individual, group and credit life.",
+    "By insurer, ARSEG publishes market shares of the whole market (life and non-life together), shown here when no life figure by insurer exists.",
+    "Amounts are in kwanzas as printed (some years print millions: see reference/table_map.csv).",
+    "Several insurers left the market: Providência Royal (licence revoked June 2025), Triunfal (in liquidation 2025), Global Seguros (licence revoked February 2026; its book was split across ENSA, Nossa, Fidelidade Angola and Mundial from May 2026, in proportions not published, so their growth after that date is partly acquired)."
+  ],
+  "discover": [
+    {
+      "listing_urls": [
+        "https://www.arseg.ao/noticias/",
+        "https://www.arseg.ao/publicacoes/estudos-do-mercado/",
+        "https://www.arseg.ao/estatisticas/relatorios-anuais/"
+      ],
+      "href_pattern": "arseg\\.ao/noticias/.*relat.*mercado",
+      "must_match": "relat",
+      "must_not_match": "reclama|sancion|contas|autoriza|risco",
+      "kind": "annual_report",
+      "resolver": "page_link",
+      "link_pattern": "owa\\.arseg\\.ao/api/v1/public/download|arseg\\.ao/media/(?!m4qfepux)[^\"'?]+\\.pdf",
+      "year_from": 2016
+    },
+    {
+      "listing_urls": [
+        "https://www.arseg.ao/noticias/",
+        "https://www.arseg.ao/estatisticas/indicadores-trimestrais/2026/",
+        "https://www.arseg.ao/estatisticas/indicadores-trimestrais/2025/",
+        "https://www.arseg.ao/estatisticas/indicadores-trimestrais/2024/",
+        "https://www.arseg.ao/estatisticas/indicadores-trimestrais/2023/",
+        "https://www.arseg.ao/estatisticas/indicadores-trimestrais/2022/",
+        "https://www.arseg.ao/estatisticas/indicadores-trimestrais/2021/",
+        "https://www.arseg.ao/estatisticas/indicadores-trimestrais/2020/"
+      ],
+      "href_pattern": "arseg\\.ao/noticias/.*(indicadores|trimestre)",
+      "must_match": "trimestre",
+      "kind": "quarterly_indicators",
+      "resolver": "page_link",
+      "link_pattern": "owa\\.arseg\\.ao/api/v1/public/download|arseg\\.ao/media/(?!m4qfepux)[^\"'?]+\\.pdf",
+      "year_from": 2020
+    }
+  ]
+}
