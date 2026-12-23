@@ -1,0 +1,27 @@
+{
+  "notes": [
+    "Insurer figures by line come from the member statistics of ASAN, the insurers' association, not from ARSEG. ASAN's members make up about 90% of ARSEG's market premium in 2021-2022 and 95-96% in 2023-2025. Insurers outside ASAN use the share ARSEG prints × the market total, which is approximate.",
+    "Full-year market totals are ARSEG's, so insurers can add up to slightly less than the market. Where ARSEG prints no market figure (the parts of life, accidents and health in 2021), the market is the sum of ASAN's members.",
+    "H1 2025 and H1 2026 are ASAN members only; no ARSEG half-year total by line was found. Compare H1 with H1, not with a full year. Global Seguros is not in the 2026 workbook.",
+    "A Mundial's sheet in the June 2026 workbook puts its H1 2025 health premium (AOA 2.47 bn) on the travel row. The market sheet and its full-year figures show it is health, so it is moved back.",
+    "The death-benefit line under life is the closest available match to the Kenya risk loss ratio, but it is gross of reinsurance.",
+    "Some insurers are missing from ARSEG's tables in some years: Master, Sol and Tranquilidade in 2020, and Sol in 2025 (printed as 0%). A blank does not mean the insurer wrote no business. Where ASAN has the figure (Sol, 2025), it is used."
+  ],
+  "coverage": [
+    "Market by line: gross premium and gross claims 2017-2025, claims paid 2022-2025, ceded premium 2017-2024 (all classes for 2025).",
+    "By insurer and line (ASAN): gross premium and claims 2021-2025, H1 2025 and H1 2026. Shares of all classes from 2017 and net result 2022-2025 from ARSEG."
+  ],
+  "source_label": "ARSEG's published reports and ASAN member statistics",
+  "swap": [
+    {
+      "file": "Junho 2026",
+      "sheet": "MUNDIAL",
+      "measure": "gross_premium",
+      "year": 2025,
+      "lines": [
+        "nl_health",
+        "nl_travel"
+      ]
+    }
+  ]
+}

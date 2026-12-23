@@ -1,7 +1,8 @@
 # Angola Insurance Data
 
-Angola's insurance market, life and non-life, 2017 to 2025, rebuilt from the annual market reports of the regulator,
-ARSEG. Renamed, merged and exited companies sit on one continuous line, with a dated, sourced note for every change.
+Angola's insurance market, life and non-life, 2017 to 2025 and the first halves of 2025 and 2026. Market figures come from
+the annual reports of the regulator, ARSEG; figures by insurer and line come from the member statistics of ASAN, the
+insurers' association. Renamed, merged and exited companies sit on one continuous line, with a dated, sourced note for every change.
 
 It follows the method of the Kenya repository: every figure traces to its report and page, lines are checked against
 the printed totals, and every printed name maps to one stable id. The code and output schema are shared with
@@ -16,12 +17,15 @@ the printed totals, and every printed name maps to one stable id. The code and o
 | Reinsurance premium ceded by line | 2017–2024 (2025: all classes only) | Market |
 | Commission by line, direct business | 2018–2022 | Market |
 | Expenses, financial result and net result | Net result 2017–2025; the rest 2023 or 2024 onward | Market, all classes |
+| Gross premium, claims paid, change in claims provision and gross claims by line (ASAN) | 2021–2025, H1 2025, H1 2026 | Insurer |
 | Share of premium | All classes 2017–2025; life and non-life 2023–2025 | Insurer |
 | Net result | 2022–2025 | Insurer |
 
-**Premium by insurer is derived.** ARSEG prints only shares, so premium = printed share × printed market total. Many
-2024 and 2025 shares are rounded to 0.1 or a whole percentage point, so treat those as approximate. Claims and
-business lines by insurer are not published.
+**Two sources by insurer.** ASAN's members make up about 90% of ARSEG's market premium in 2021–2022 and 95–96% in
+2023–2025 (`validation/asan_vs_arseg.csv`). ASAN's statistics are not an ARSEG publication. For 2017–2020, and for
+insurers outside ASAN, premium is derived: ARSEG's printed share × its printed market total. Many 2024 and 2025 shares
+are rounded to 0.1 or a whole percentage point, so treat those as approximate. The `table_key` column says which source a
+value has: `asan` or `arseg_shares`. Full-year market totals are ARSEG's; half-year totals are ASAN's members added up.
 
 **Loss ratio is gross**: claims incurred before reinsurance ÷ gross written premium, the basis ARSEG uses
 (`gross_loss_ratio`). The Kenya-style risk loss ratio needs net figures and a group, individual and credit life split,
@@ -31,6 +35,9 @@ and ARSEG publishes neither.
 
 `validation/arseg_lines_check.csv` adds up the lines of every table and compares them with the printed total. 34 of 35
 agree within 0.1%. The exception is in the report itself: the 2024 premium lines are 0.12% short.
+
+`validation/asan_market_check.csv` adds up the insurers in each ASAN workbook and compares them with its market sheet:
+696 of 712 totals agree.
 
 Known oddities in ARSEG's reports:
 - The 2021 report swaps the transport and petrochemical labels in the ceded premium table, so 2021 is read from the 2022 report.
@@ -42,12 +49,13 @@ Known oddities in ARSEG's reports:
 
 | File | What it holds |
 |---|---|
-| `data/processed/life_annual_by_company.csv` | Per insurer, year and line: premium, share, rank, net result |
+| `data/processed/life_annual_by_company.csv` | Per insurer, year and line: premium, claims, loss ratio, share, rank, net result |
 | `data/processed/life_market_by_line.csv` | The market per year and line |
 | `data/processed/life_standard.csv.gz` | Every value on a standard line and measure, in AOA and US$, with its source page |
 | `data/processed/life_consolidated.xlsx` | All of the above for Excel |
 | `reference/arseg_tables.csv` | Which page and column of each report holds which table and year |
 | `reference/arseg_items.csv` | Single figures typed in from the reports, with page |
+| `reference/asan_figures.csv` | ASAN figures by insurer, line and period, in kwanza, with the workbook they came from |
 | `reference/corporate_events.csv` | Renames, licence withdrawals and the Global Seguros transfer |
 | `site/` | The explorer page |
 
@@ -66,9 +74,8 @@ pip install -r requirements.txt     # also needs poppler (pdftotext)
 PYTHONPATH=src python -m pytest -q tests
 ```
 
-`src/lifedata/asan_workbooks.py` can add insurer figures by line from ASAN member workbooks. They are not public, so
-they are read only from `private/asan/`, which git ignores. To keep the results out of the repository as well, build into
-another folder with `LIFEDATA_ROOT=/some/folder`.
+ASAN's figures are read from `reference/asan_figures.csv`. To add a new workbook, put it with the earlier ones in
+`private/asan/` (git-ignored) and run `PYTHONPATH=src python -m lifedata.asan_workbooks`, which rewrites that file.
 
 The explorer goes live at `https://willmanyonga.github.io/angola-insurance/` once Pages is switched on (Settings → Pages →
 Source: GitHub Actions).

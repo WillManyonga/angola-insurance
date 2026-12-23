@@ -4,5 +4,5 @@ __pycache__/
 .venv/
 ~$*.xlsx
 
-# Workbooks that are not published by the regulator (e.g. ASAN member statistics): never commit
+# Original ASAN workbooks; the figures read from them are in reference/asan_figures.csv
 private/

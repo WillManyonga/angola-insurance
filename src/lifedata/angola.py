@@ -1,4 +1,4 @@
-"""Angola: turn ARSEG's public reports and (if present) ASAN's private workbooks into long-table rows."""
+"""Angola: turn ARSEG's public reports and ASAN's member statistics into long-table rows."""
 import os
 
 from . import arseg_reports, asan_workbooks
@@ -18,9 +18,8 @@ def rows(cfg):
                        r["table_key"], r["company"], r["line"], r["measure"], r["value"], r["label"]))
     chk = arseg_reports.checks(recs)
     write_csv(os.path.join(VALIDATION, "arseg_lines_check.csv"), chk, list(chk[0]))
-    asan, achk = asan_workbooks.records()
+    asan = asan_workbooks.records()
     if asan:
-        write_csv(os.path.join(VALIDATION, "asan_market_check.csv"), achk, list(achk[0]))
         nov = [r for r in asan if r["month"] not in (3, 6, 9, 12)]
         write_csv(os.path.join(PROCESSED, "asan_other_months.csv"), nov, list(asan[0]))
         half = {}  # ARSEG prints no half-year totals by line, so the half-year market is ASAN's members added up
@@ -34,5 +33,5 @@ def rows(cfg):
             if r["month"] in (3, 6, 9, 12):
                 out.append(row(r["year"], r["file_year"], r["month"] // 3, "annual" if r["month"] == 12 else "ytd", "asan_workbook",
                                r["source"], "sheet", "asan", r["company"], r["line"], r["measure"], r["value"], r["label"]))
-        print(f"ASAN workbooks: {len(asan)} values, {sum(c['status'] == 'ok' for c in achk)} of {len(achk)} totals agree")
+        print(f"ASAN workbooks: {len(asan)} values")
     return out

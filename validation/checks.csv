@@ -1,1 +1,301 @@
 check,source_file,where,item,expected,got,gap,ok
+splits,annual,2023Q4,alianca: life lines,24086453.0,24086453.0,0.0,1
+splits,annual,2023Q4,alianca: non-life lines,17989164781.63,17989164781.629993,-7.62939453125e-06,1
+splits,annual,2023Q4,alianca: life + non-life,18013251234.63,18013251234.63,0.0,1
+splits,annual,2024Q4,alianca: life lines,6157923.0,6157923.0,0.0,1
+splits,annual,2024Q4,alianca: non-life lines,18567724555.99,18567724555.99,0.0,1
+splits,annual,2024Q4,alianca: life + non-life,18573882478.99,18573882478.99,0.0,1
+splits,annual,2025Q4,alianca: life lines,33524725.0,33524725.0,0.0,1
+splits,annual,2025Q4,alianca: non-life lines,18425437203.01,18425437203.01,0.0,1
+splits,annual,2025Q4,alianca: life + non-life,18458961928.01,18458961928.01,0.0,1
+splits,ytd,2025Q2,alianca: life lines,2398202.0,2398202.0,0.0,1
+splits,ytd,2025Q2,alianca: non-life lines,3918165287.69,3918165287.6900005,4.76837158203125e-07,1
+splits,ytd,2025Q2,alianca: life + non-life,3920563489.69,3920563489.69,0.0,1
+splits,ytd,2026Q2,alianca: life lines,1755218.31,1755218.31,0.0,1
+splits,ytd,2026Q2,alianca: non-life lines,6221671308.15,6221671308.150001,9.5367431640625e-07,1
+splits,ytd,2026Q2,alianca: life + non-life,6223426526.46,6223426526.46,0.0,1
+splits,annual,2021Q4,bic_seguros: life lines,740000000.0,740000000.0,0.0,1
+splits,annual,2021Q4,bic_seguros: non-life lines,12193000000.0,12193000000.0,0.0,1
+splits,annual,2021Q4,bic_seguros: life + non-life,12933000000.0,12933000000.0,0.0,1
+splits,annual,2022Q4,bic_seguros: life lines,959000000.0,959000000.0,0.0,1
+splits,annual,2022Q4,bic_seguros: non-life lines,12166000000.0,12166000000.0,0.0,1
+splits,annual,2022Q4,bic_seguros: life + non-life,13125000000.0,13125000000.0,0.0,1
+splits,annual,2023Q4,bic_seguros: life lines,1450356663.93,1450356663.93,0.0,1
+splits,annual,2023Q4,bic_seguros: non-life lines,13680865962.36,13680865962.36,0.0,1
+splits,annual,2023Q4,bic_seguros: life + non-life,15131222626.29,15131222626.29,0.0,1
+splits,annual,2024Q4,bic_seguros: life lines,1310892458.54,1310892458.54,0.0,1
+splits,annual,2024Q4,bic_seguros: non-life lines,15838954222.1,15838954222.099998,-1.9073486328125e-06,1
+splits,annual,2024Q4,bic_seguros: life + non-life,17149846680.64,17149846680.64,0.0,1
+splits,annual,2025Q4,bic_seguros: life lines,988647427.01,988647427.01,0.0,1
+splits,annual,2025Q4,bic_seguros: non-life lines,18730754927.31,18730754927.310005,3.814697265625e-06,1
+splits,annual,2025Q4,bic_seguros: life + non-life,19719402354.32,19719402354.32,0.0,1
+splits,ytd,2025Q2,bic_seguros: life lines,393565251.85,393565251.85,0.0,1
+splits,ytd,2025Q2,bic_seguros: non-life lines,7869519084.86,7869519084.86,0.0,1
+splits,ytd,2025Q2,bic_seguros: life + non-life,8263084336.71,8263084336.71,0.0,1
+splits,ytd,2026Q2,bic_seguros: life lines,452761659.34,452761659.34,0.0,1
+splits,ytd,2026Q2,bic_seguros: non-life lines,8088651831.36,8088651831.36,0.0,1
+splits,ytd,2026Q2,bic_seguros: life + non-life,8541413490.7,8541413490.7,0.0,1
+splits,annual,2021Q4,ensa: life lines,1234498822.44,1234498822.44,0.0,1
+splits,annual,2021Q4,ensa: non-life lines,96534937804.28,96534937804.28,0.0,1
+splits,annual,2021Q4,ensa: life + non-life,97769436626.72,97769436626.72,0.0,1
+splits,annual,2022Q4,ensa: life lines,857653873.55,857653873.55,0.0,1
+splits,annual,2022Q4,ensa: non-life lines,95376994625.23,95376994625.23,0.0,1
+splits,annual,2022Q4,ensa: life + non-life,96234648498.78,96234648498.78,0.0,1
+splits,annual,2023Q4,ensa: life lines,951430895.55,951430895.55,0.0,1
+splits,annual,2023Q4,ensa: non-life lines,95245816371.1,95245816371.1,0.0,1
+splits,annual,2023Q4,ensa: life + non-life,96197247266.65,96197247266.65001,1.52587890625e-05,1
+splits,annual,2024Q4,ensa: life lines,1064738749.35,1064738749.35,0.0,1
+splits,annual,2024Q4,ensa: non-life lines,122565801542.68,122565801542.68,0.0,1
+splits,annual,2024Q4,ensa: life + non-life,123630540292.03,123630540292.03,0.0,1
+splits,annual,2025Q4,ensa: life lines,1568966793.36,1568966793.36,0.0,1
+splits,annual,2025Q4,ensa: non-life lines,153210337697.31,153210337697.30997,-3.0517578125e-05,1
+splits,annual,2025Q4,ensa: life + non-life,154779304490.67,154779304490.66998,-3.0517578125e-05,1
+splits,ytd,2025Q2,ensa: life lines,559595505.13,559595505.13,0.0,1
+splits,ytd,2025Q2,ensa: non-life lines,94209193102.01,94209193102.01,0.0,1
+splits,ytd,2025Q2,ensa: life + non-life,94768788607.14,94768788607.14,0.0,1
+splits,ytd,2026Q2,ensa: life lines,1119286087.68,1119286087.68,0.0,1
+splits,ytd,2026Q2,ensa: non-life lines,101198688195.36,101198688195.35999,-1.52587890625e-05,1
+splits,ytd,2026Q2,ensa: life + non-life,102317974283.04,102317974283.04,0.0,1
+splits,annual,2021Q4,fidelidade_angola: life lines,1118361284.78,1118361284.78,0.0,1
+splits,annual,2021Q4,fidelidade_angola: non-life lines,30007486941.38,30007486941.38,0.0,1
+splits,annual,2021Q4,fidelidade_angola: life + non-life,31125848226.16,31125848226.16,0.0,1
+splits,annual,2022Q4,fidelidade_angola: life lines,2107915833.21,2107915833.21,0.0,1
+splits,annual,2022Q4,fidelidade_angola: non-life lines,34704727554.79,34704727554.79,0.0,1
+splits,annual,2022Q4,fidelidade_angola: life + non-life,36812643388.0,36812643388.0,0.0,1
+splits,annual,2023Q4,fidelidade_angola: life lines,2275812106.33,2275812106.33,0.0,1
+splits,annual,2023Q4,fidelidade_angola: non-life lines,44422770228.48,44422770228.48,0.0,1
+splits,annual,2023Q4,fidelidade_angola: life + non-life,46698582334.81,46698582334.810005,7.62939453125e-06,1
+splits,annual,2024Q4,fidelidade_angola: life lines,2495951534.69,2495951534.6899996,-4.76837158203125e-07,1
+splits,annual,2024Q4,fidelidade_angola: non-life lines,50816081403.76,50816081403.759995,-7.62939453125e-06,1
+splits,annual,2024Q4,fidelidade_angola: life + non-life,53312032938.45,53312032938.450005,7.62939453125e-06,1
+splits,annual,2025Q4,fidelidade_angola: life lines,3149086778.68,3149086778.68,0.0,1
+splits,annual,2025Q4,fidelidade_angola: non-life lines,49277082280.22,49277082280.21999,-7.62939453125e-06,1
+splits,annual,2025Q4,fidelidade_angola: life + non-life,52426169058.9,52426169058.9,0.0,1
+splits,ytd,2025Q2,fidelidade_angola: life lines,1511603033.61,1511603033.61,0.0,1
+splits,ytd,2025Q2,fidelidade_angola: non-life lines,22479671696.6,22479671696.6,0.0,1
+splits,ytd,2025Q2,fidelidade_angola: life + non-life,23991274730.21,23991274730.21,0.0,1
+splits,ytd,2026Q2,fidelidade_angola: life lines,2193521712.68,2193521712.6800003,4.76837158203125e-07,1
+splits,ytd,2026Q2,fidelidade_angola: non-life lines,23371311644.88,23371311644.880005,3.814697265625e-06,1
+splits,ytd,2026Q2,fidelidade_angola: life + non-life,25564833357.56,25564833357.56,0.0,1
+splits,annual,2021Q4,fortaleza: life lines,64446452.44,64446452.44,0.0,1
+splits,annual,2021Q4,fortaleza: non-life lines,8800293058.2,8800293058.2,0.0,1
+splits,annual,2021Q4,fortaleza: life + non-life,8864739510.64,8864739510.640001,1.9073486328125e-06,1
+splits,annual,2022Q4,fortaleza: life lines,60230616.51,60230616.51,0.0,1
+splits,annual,2022Q4,fortaleza: non-life lines,8811648122.78,8811648122.78,0.0,1
+splits,annual,2022Q4,fortaleza: life + non-life,8871878739.29,8871878739.29,0.0,1
+splits,annual,2023Q4,fortaleza: life lines,61137600.89,61137600.89,0.0,1
+splits,annual,2023Q4,fortaleza: non-life lines,10822171898.42,10822171898.42,0.0,1
+splits,annual,2023Q4,fortaleza: life + non-life,10883309499.31,10883309499.31,0.0,1
+splits,annual,2024Q4,fortaleza: life lines,72368392.39,72368392.39,0.0,1
+splits,annual,2024Q4,fortaleza: non-life lines,13054618321.09,13054618321.089998,-1.9073486328125e-06,1
+splits,annual,2024Q4,fortaleza: life + non-life,13126986713.48,13126986713.48,0.0,1
+splits,annual,2025Q4,fortaleza: life lines,129771473.43,129771473.43,0.0,1
+splits,annual,2025Q4,fortaleza: non-life lines,18816757870.88,18816757870.88,0.0,1
+splits,annual,2025Q4,fortaleza: life + non-life,18946529344.31,18946529344.31,0.0,1
+splits,ytd,2025Q2,fortaleza: life lines,57667809.09,57667809.09,0.0,1
+splits,ytd,2025Q2,fortaleza: non-life lines,6160503549.86,6160503549.86,0.0,1
+splits,ytd,2025Q2,fortaleza: life + non-life,6218171358.95,6218171358.95,0.0,1
+splits,ytd,2026Q2,fortaleza: life lines,126020780.14,126020780.14,0.0,1
+splits,ytd,2026Q2,fortaleza: non-life lines,6570068342.19,6570068342.19,0.0,1
+splits,ytd,2026Q2,fortaleza: life + non-life,6696089122.33,6696089122.33,0.0,1
+splits,annual,2021Q4,global_seguros: life lines,463946402.0,463946402.0,0.0,1
+splits,annual,2021Q4,global_seguros: non-life lines,6245549418.0,6245549418.0,0.0,1
+splits,annual,2021Q4,global_seguros: life + non-life,6709495820.0,6709495820.0,0.0,1
+splits,annual,2022Q4,global_seguros: life lines,100478213.58,100478213.58,0.0,1
+splits,annual,2022Q4,global_seguros: non-life lines,8468362330.96,8468362330.960001,9.5367431640625e-07,1
+splits,annual,2022Q4,global_seguros: life + non-life,8568840544.54,8568840544.54,0.0,1
+splits,annual,2023Q4,global_seguros: life lines,48908584.0,48908584.0,0.0,1
+splits,annual,2023Q4,global_seguros: non-life lines,10950256572.82,10950256572.82,0.0,1
+splits,annual,2023Q4,global_seguros: life + non-life,10999165156.82,10999165156.82,0.0,1
+splits,annual,2024Q4,global_seguros: life lines,78171905.0,78171905.0,0.0,1
+splits,annual,2024Q4,global_seguros: non-life lines,9509848557.11,9509848557.11,0.0,1
+splits,annual,2024Q4,global_seguros: life + non-life,9588020462.11,9588020462.11,0.0,1
+splits,annual,2023Q4,liberty_trevo: life lines,0.0,0.0,0.0,1
+splits,annual,2023Q4,liberty_trevo: non-life lines,5203865247.2,5203865247.199999,-9.5367431640625e-07,1
+splits,annual,2023Q4,liberty_trevo: life + non-life,5203865247.2,5203865247.2,0.0,1
+splits,annual,2024Q4,liberty_trevo: life lines,0.0,0.0,0.0,1
+splits,annual,2024Q4,liberty_trevo: non-life lines,8039915883.18,8039915883.179999,-9.5367431640625e-07,1
+splits,annual,2024Q4,liberty_trevo: life + non-life,8039915883.18,8039915883.18,0.0,1
+splits,annual,2025Q4,liberty_trevo: life lines,0.0,0.0,0.0,1
+splits,annual,2025Q4,liberty_trevo: non-life lines,9251968823.21,9251968823.210001,1.9073486328125e-06,1
+splits,annual,2025Q4,liberty_trevo: life + non-life,9251968823.21,9251968823.21,0.0,1
+splits,ytd,2025Q2,liberty_trevo: life lines,0.0,0.0,0.0,1
+splits,ytd,2025Q2,liberty_trevo: non-life lines,3202576655.78,3202576655.78,0.0,1
+splits,ytd,2025Q2,liberty_trevo: life + non-life,3202576655.78,3202576655.78,0.0,1
+splits,ytd,2026Q2,liberty_trevo: life lines,0.0,0.0,0.0,1
+splits,ytd,2026Q2,liberty_trevo: non-life lines,2947418314.16,2947418314.16,0.0,1
+splits,ytd,2026Q2,liberty_trevo: life + non-life,2947418314.16,2947418314.16,0.0,1
+splits,annual,2021Q4,mundial: life lines,1373330.07,1373330.07,0.0,1
+splits,annual,2021Q4,mundial: non-life lines,4432700143.71,4432700143.71,0.0,1
+splits,annual,2021Q4,mundial: life + non-life,4434073473.78,4434073473.78,0.0,1
+splits,annual,2022Q4,mundial: life lines,14733113753.83,14733113753.83,0.0,1
+splits,annual,2022Q4,mundial: non-life lines,4364520445.88,4364520445.88,0.0,1
+splits,annual,2022Q4,mundial: life + non-life,19097634199.71,19097634199.71,0.0,1
+splits,annual,2023Q4,mundial: life lines,34195527280.89,34195527280.89,0.0,1
+splits,annual,2023Q4,mundial: non-life lines,4658169266.39,4658169266.39,0.0,1
+splits,annual,2023Q4,mundial: life + non-life,38853696547.28,38853696547.28,0.0,1
+splits,annual,2024Q4,mundial: life lines,14610446781.25,14610446781.25,0.0,1
+splits,annual,2024Q4,mundial: non-life lines,8278888921.98,8278888921.9800005,9.5367431640625e-07,1
+splits,annual,2024Q4,mundial: life + non-life,22889335703.23,22889335703.23,0.0,1
+splits,annual,2025Q4,mundial: life lines,14350507519.56,14350507519.56,0.0,1
+splits,annual,2025Q4,mundial: non-life lines,11619255247.74,11619255247.740002,1.9073486328125e-06,1
+splits,annual,2025Q4,mundial: life + non-life,25969762767.3,25969762767.3,0.0,1
+splits,ytd,2025Q2,mundial: life lines,7111532674.91,7111532674.91,0.0,1
+splits,ytd,2025Q2,mundial: non-life lines,6208757403.03,6208757403.03,0.0,1
+splits,ytd,2025Q2,mundial: life + non-life,13320290077.94,13320290077.939999,-1.9073486328125e-06,1
+splits,ytd,2026Q2,mundial: life lines,11210257681.41,11210257681.41,0.0,1
+splits,ytd,2026Q2,mundial: non-life lines,6370533676.31,6370533676.309999,-9.5367431640625e-07,1
+splits,ytd,2026Q2,mundial: life + non-life,17580791357.72,17580791357.72,0.0,1
+splits,annual,2021Q4,nossa: life lines,2064480219.0,2064480219.0,0.0,1
+splits,annual,2021Q4,nossa: non-life lines,34098401221.47,34098401221.469997,-3.814697265625e-06,1
+splits,annual,2021Q4,nossa: life + non-life,36162881440.47,36162881440.47,0.0,1
+splits,annual,2022Q4,nossa: life lines,3124742116.5,3124742116.5,0.0,1
+splits,annual,2022Q4,nossa: non-life lines,42117159295.31,42117159295.31001,1.52587890625e-05,1
+splits,annual,2022Q4,nossa: life + non-life,45241901411.81,45241901411.81,0.0,1
+splits,annual,2023Q4,nossa: life lines,4015976816.91,4015976816.91,0.0,1
+splits,annual,2023Q4,nossa: non-life lines,50336871905.66,50336871905.66,0.0,1
+splits,annual,2023Q4,nossa: life + non-life,54352848722.57,54352848722.57001,7.62939453125e-06,1
+splits,annual,2024Q4,nossa: life lines,6086430980.77,6086430980.77,0.0,1
+splits,annual,2024Q4,nossa: non-life lines,71956745098.17,71956745098.17,0.0,1
+splits,annual,2024Q4,nossa: life + non-life,78043176078.94,78043176078.94,0.0,1
+splits,annual,2025Q4,nossa: life lines,20164966331.78,20164966331.78,0.0,1
+splits,annual,2025Q4,nossa: non-life lines,95938130306.57,95938130306.57,0.0,1
+splits,annual,2025Q4,nossa: life + non-life,116103096638.35,116103096638.35,0.0,1
+splits,ytd,2025Q2,nossa: life lines,8105188677.68,8105188677.68,0.0,1
+splits,ytd,2025Q2,nossa: non-life lines,36782571414.03,36782571414.02999,-7.62939453125e-06,1
+splits,ytd,2025Q2,nossa: life + non-life,44887760091.71,44887760091.71,0.0,1
+splits,ytd,2026Q2,nossa: life lines,12860738332.81,12860738332.81,0.0,1
+splits,ytd,2026Q2,nossa: non-life lines,53402283480.95,53402283480.950005,7.62939453125e-06,1
+splits,ytd,2026Q2,nossa: life + non-life,66263021813.76,66263021813.759995,-7.62939453125e-06,1
+splits,annual,2024Q4,prefira: life lines,0.0,0.0,0.0,1
+splits,annual,2024Q4,prefira: non-life lines,0.0,0.0,0.0,1
+splits,annual,2024Q4,prefira: life + non-life,0.0,0.0,0.0,1
+splits,annual,2025Q4,prefira: life lines,327732.0,327732.0,0.0,1
+splits,annual,2025Q4,prefira: non-life lines,366489534.39,366489534.39,0.0,1
+splits,annual,2025Q4,prefira: life + non-life,366817266.39,366817266.39,0.0,1
+splits,ytd,2025Q2,prefira: life lines,0.0,0.0,0.0,1
+splits,ytd,2025Q2,prefira: non-life lines,37310579.49,37310579.49,0.0,1
+splits,ytd,2025Q2,prefira: life + non-life,37310579.49,37310579.49,0.0,1
+splits,ytd,2026Q2,prefira: life lines,334258.02,334258.02,0.0,1
+splits,ytd,2026Q2,prefira: non-life lines,274860272.65,274860272.65000004,5.960464477539063e-08,1
+splits,ytd,2026Q2,prefira: life + non-life,275194530.67,275194530.66999996,-5.960464477539063e-08,1
+splits,annual,2021Q4,protteja: life lines,0.0,0.0,0.0,1
+splits,annual,2021Q4,protteja: non-life lines,9039208559.07,9039208559.07,0.0,1
+splits,annual,2021Q4,protteja: life + non-life,9039208559.07,9039208559.07,0.0,1
+splits,annual,2022Q4,protteja: life lines,0.0,0.0,0.0,1
+splits,annual,2022Q4,protteja: non-life lines,8667564584.98,8667564584.98,0.0,1
+splits,annual,2022Q4,protteja: life + non-life,8667564584.98,8667564584.98,0.0,1
+splits,annual,2023Q4,protteja: life lines,0.0,0.0,0.0,1
+splits,annual,2023Q4,protteja: non-life lines,9410146647.0,9410146647.0,0.0,1
+splits,annual,2023Q4,protteja: life + non-life,9410146647.0,9410146647.0,0.0,1
+splits,annual,2024Q4,protteja: life lines,0.0,0.0,0.0,1
+splits,annual,2024Q4,protteja: non-life lines,15168311567.0,15168311567.0,0.0,1
+splits,annual,2024Q4,protteja: life + non-life,15168311567.0,15168311567.0,0.0,1
+splits,annual,2025Q4,protteja: life lines,0.0,0.0,0.0,1
+splits,annual,2025Q4,protteja: non-life lines,21539724788.7,21539724788.700005,3.814697265625e-06,1
+splits,annual,2025Q4,protteja: life + non-life,21539724788.7,21539724788.7,0.0,1
+splits,ytd,2025Q2,protteja: life lines,0.0,0.0,0.0,1
+splits,ytd,2025Q2,protteja: non-life lines,8057100000.0,8057100000.0,0.0,1
+splits,ytd,2025Q2,protteja: life + non-life,8057100000.0,8057100000.0,0.0,1
+splits,ytd,2026Q2,protteja: life lines,0.0,0.0,0.0,1
+splits,ytd,2026Q2,protteja: non-life lines,6274090000.0,6274090000.0,0.0,1
+splits,ytd,2026Q2,protteja: life + non-life,6274090000.0,6274090000.0,0.0,1
+splits,annual,2021Q4,sanlam_angola: life lines,1032113285.29,1032113285.3000001,0.010000109672546387,1
+splits,annual,2021Q4,sanlam_angola: non-life lines,34233318718.43,34233318718.420002,-0.009998321533203125,1
+splits,annual,2021Q4,sanlam_angola: life + non-life,35265432003.72,35265432003.72,0.0,1
+splits,annual,2022Q4,sanlam_angola: life lines,2494729947.76,2494729947.76,0.0,1
+splits,annual,2022Q4,sanlam_angola: non-life lines,31625151929.26,31625151929.250004,-0.0099945068359375,1
+splits,annual,2022Q4,sanlam_angola: life + non-life,34119881877.02,34119881877.019997,-3.814697265625e-06,1
+splits,annual,2023Q4,sanlam_angola: life lines,3613623266.71,3613623266.71,0.0,1
+splits,annual,2023Q4,sanlam_angola: non-life lines,31555776395.76,31555776395.760002,3.814697265625e-06,1
+splits,annual,2023Q4,sanlam_angola: life + non-life,35169399662.47,35169399662.47,0.0,1
+splits,annual,2024Q4,sanlam_angola: life lines,3814457715.83,3814457715.83,0.0,1
+splits,annual,2024Q4,sanlam_angola: non-life lines,40034817105.14,40034817105.15,0.01000213623046875,1
+splits,annual,2024Q4,sanlam_angola: life + non-life,43849274820.98,43849274820.97,-0.01000213623046875,1
+splits,annual,2025Q4,sanlam_angola: life lines,4707761893.25,4707761893.25,0.0,1
+splits,annual,2025Q4,sanlam_angola: non-life lines,49386678651.06,49386678651.03999,-0.0200042724609375,1
+splits,annual,2025Q4,sanlam_angola: life + non-life,54094440544.31,54094440544.31,0.0,1
+splits,ytd,2025Q2,sanlam_angola: life lines,2223339279.59,2223339279.59,0.0,1
+splits,ytd,2025Q2,sanlam_angola: non-life lines,25855609949.99,25855609949.990005,3.814697265625e-06,1
+splits,ytd,2025Q2,sanlam_angola: life + non-life,28078949229.57,28078949229.58,0.01000213623046875,1
+splits,ytd,2026Q2,sanlam_angola: life lines,2127907252.22,2127907252.22,0.0,1
+splits,ytd,2026Q2,sanlam_angola: non-life lines,30301700372.88,30301700372.870003,-0.009998321533203125,1
+splits,ytd,2026Q2,sanlam_angola: life + non-life,32429607625.1,32429607625.100002,3.814697265625e-06,1
+splits,annual,2021Q4,sol_seguros: life lines,442528987.57,442528987.57,0.0,1
+splits,annual,2021Q4,sol_seguros: non-life lines,2397735187.56,2397735187.5600004,4.76837158203125e-07,1
+splits,annual,2021Q4,sol_seguros: life + non-life,2840264175.13,2840264175.13,0.0,1
+splits,annual,2022Q4,sol_seguros: life lines,374167943.68,374167943.68,0.0,1
+splits,annual,2022Q4,sol_seguros: non-life lines,4085190054.07,4085190054.07,0.0,1
+splits,annual,2022Q4,sol_seguros: life + non-life,4459357997.75,4459357997.75,0.0,1
+splits,annual,2023Q4,sol_seguros: life lines,908753076.74,908753076.74,0.0,1
+splits,annual,2023Q4,sol_seguros: non-life lines,5417238841.65,5417238841.65,0.0,1
+splits,annual,2023Q4,sol_seguros: life + non-life,6325991918.39,6325991918.389999,-9.5367431640625e-07,1
+splits,annual,2024Q4,sol_seguros: life lines,809945376.99,809945376.99,0.0,1
+splits,annual,2024Q4,sol_seguros: non-life lines,7873279495.48,7873279495.4800005,9.5367431640625e-07,1
+splits,annual,2024Q4,sol_seguros: life + non-life,8683224872.47,8683224872.47,0.0,1
+splits,annual,2025Q4,sol_seguros: life lines,488360652.04,488360652.04,0.0,1
+splits,annual,2025Q4,sol_seguros: non-life lines,9053740168.07,9047434190.2,-6305977.869998932,1
+splits,annual,2025Q4,sol_seguros: life + non-life,9542100820.11,9542100820.11,0.0,1
+splits,ytd,2025Q2,sol_seguros: life lines,234841338.76,234841338.76,0.0,1
+splits,ytd,2025Q2,sol_seguros: non-life lines,3702860705.92,3702860705.9199996,-4.76837158203125e-07,1
+splits,ytd,2025Q2,sol_seguros: life + non-life,3937702044.68,3937702044.6800003,4.76837158203125e-07,1
+splits,ytd,2026Q2,sol_seguros: life lines,543440404.96,543440404.96,0.0,1
+splits,ytd,2026Q2,sol_seguros: non-life lines,4455957569.86,4455957569.860001,9.5367431640625e-07,1
+splits,ytd,2026Q2,sol_seguros: life + non-life,4999397974.82,4999397974.82,0.0,1
+splits,annual,2021Q4,stas: life lines,0.0,0.0,0.0,1
+splits,annual,2021Q4,stas: non-life lines,5341611368.72,5341611368.72,0.0,1
+splits,annual,2021Q4,stas: life + non-life,5341611368.72,5341611368.72,0.0,1
+splits,annual,2022Q4,stas: life lines,19807156.75,19807156.75,0.0,1
+splits,annual,2022Q4,stas: non-life lines,8570141124.44,8570141124.44,0.0,1
+splits,annual,2022Q4,stas: life + non-life,8589948281.19,8589948281.189999,-1.9073486328125e-06,1
+splits,annual,2023Q4,stas: life lines,400034244.52,400034244.52,0.0,1
+splits,annual,2023Q4,stas: non-life lines,5302053187.01,5302053187.01,0.0,1
+splits,annual,2023Q4,stas: life + non-life,5702087431.53,5702087431.530001,9.5367431640625e-07,1
+splits,annual,2024Q4,stas: life lines,161766.36,161766.36,0.0,1
+splits,annual,2024Q4,stas: non-life lines,6728723251.66,6728723251.66,0.0,1
+splits,annual,2024Q4,stas: life + non-life,6728885018.02,6728885018.0199995,-9.5367431640625e-07,1
+splits,annual,2025Q4,stas: life lines,0.0,0.0,0.0,1
+splits,annual,2025Q4,stas: non-life lines,7768590964.28,7768590964.28,0.0,1
+splits,annual,2025Q4,stas: life + non-life,7768590964.28,7768590964.28,0.0,1
+splits,ytd,2025Q2,stas: life lines,0.0,0.0,0.0,1
+splits,ytd,2025Q2,stas: non-life lines,1443941994.55,1443941994.5499997,-2.384185791015625e-07,1
+splits,ytd,2025Q2,stas: life + non-life,1443941994.55,1443941994.55,0.0,1
+splits,ytd,2026Q2,stas: life lines,0.0,0.0,0.0,1
+splits,ytd,2026Q2,stas: non-life lines,3181920065.15,3181920065.15,0.0,1
+splits,ytd,2026Q2,stas: life + non-life,3181920065.15,3181920065.15,0.0,1
+splits,annual,2023Q4,tranquilidade_ao: life lines,42002879.43,42002879.43,0.0,1
+splits,annual,2023Q4,tranquilidade_ao: non-life lines,5917492962.06,5917492962.06,0.0,1
+splits,annual,2023Q4,tranquilidade_ao: life + non-life,5959495841.49,5959495841.490001,9.5367431640625e-07,1
+splits,annual,2024Q4,tranquilidade_ao: life lines,104052337.46,104052337.46,0.0,1
+splits,annual,2024Q4,tranquilidade_ao: non-life lines,5946268981.33,5946268981.330001,9.5367431640625e-07,1
+splits,annual,2024Q4,tranquilidade_ao: life + non-life,6050321318.79,6050321318.79,0.0,1
+splits,annual,2025Q4,tranquilidade_ao: life lines,29665730.45,29665730.45,0.0,1
+splits,annual,2025Q4,tranquilidade_ao: non-life lines,11905805045.65,11905805045.65,0.0,1
+splits,annual,2025Q4,tranquilidade_ao: life + non-life,11935470776.1,11935470776.1,0.0,1
+splits,ytd,2025Q2,tranquilidade_ao: life lines,21403492.08,21403492.08,0.0,1
+splits,ytd,2025Q2,tranquilidade_ao: non-life lines,1776594855.03,1776594855.0299997,-2.384185791015625e-07,1
+splits,ytd,2025Q2,tranquilidade_ao: life + non-life,1797998347.11,1797998347.11,0.0,1
+splits,ytd,2026Q2,tranquilidade_ao: life lines,34073021.15,34073021.15,0.0,1
+splits,ytd,2026Q2,tranquilidade_ao: non-life lines,3960275724.66,3960275724.66,0.0,1
+splits,ytd,2026Q2,tranquilidade_ao: life + non-life,3994348745.81,3994348745.81,0.0,1
+splits,ytd,2025Q2,unisaude: life lines,0.0,0.0,0.0,1
+splits,ytd,2025Q2,unisaude: non-life lines,3740123226.43,3740123226.4300003,4.76837158203125e-07,1
+splits,ytd,2025Q2,unisaude: life + non-life,3740123226.43,3740123226.43,0.0,1
+splits,ytd,2026Q2,unisaude: life lines,0.0,0.0,0.0,1
+splits,ytd,2026Q2,unisaude: non-life lines,5684643669.75,5684643669.75,0.0,1
+splits,ytd,2026Q2,unisaude: life + non-life,5684643669.75,5684643669.75,0.0,1
+splits,annual,2023Q4,viva: life lines,478938888.73,478938888.73,0.0,1
+splits,annual,2023Q4,viva: non-life lines,3937876083.06,3937876083.0599995,-4.76837158203125e-07,1
+splits,annual,2023Q4,viva: life + non-life,4416814971.79,4416814971.79,0.0,1
+splits,annual,2024Q4,viva: life lines,618608991.23,618608991.23,0.0,1
+splits,annual,2024Q4,viva: non-life lines,28691455559.03,28691455559.03,0.0,1
+splits,annual,2024Q4,viva: life + non-life,29310064550.26,29310064550.26,0.0,1
+splits,annual,2025Q4,viva: life lines,498693501.13,498693501.13,0.0,1
+splits,annual,2025Q4,viva: non-life lines,34936390227.66,34936390227.66,0.0,1
+splits,annual,2025Q4,viva: life + non-life,35435083728.79,35435083728.79,0.0,1
+splits,ytd,2025Q2,viva: life lines,297435182.59,297435182.59000003,5.960464477539063e-08,1
+splits,ytd,2025Q2,viva: non-life lines,11276509903.95,11276509903.949999,-1.9073486328125e-06,1
+splits,ytd,2025Q2,viva: life + non-life,11573945086.54,11573945086.54,0.0,1
+splits,ytd,2026Q2,viva: life lines,560754035.88,560754035.88,0.0,1
+splits,ytd,2026Q2,viva: non-life lines,24131663719.71,24131663719.710003,3.814697265625e-06,1
+splits,ytd,2026Q2,viva: life + non-life,24692417755.59,24692417755.59,0.0,1

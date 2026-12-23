@@ -3,7 +3,7 @@ import os
 import pytest
 
 from lifedata import arseg_reports as a
-from lifedata.asan_workbooks import SUB, TOP
+from lifedata import asan_workbooks
 
 
 def test_portuguese_numbers_and_pairs():
@@ -28,9 +28,12 @@ def test_reports_agree_with_printed_totals(monkeypatch):
     assert bad <= {("gross_premium", 2024)}
 
 
-def test_repository_holds_no_private_figures():
-    import pandas as pd
-    p = os.path.join(os.path.dirname(__file__), "..", "data", "processed", "life_standard.csv.gz")
-    d = pd.read_csv(p)
-    assert not (d.table_key == "asan").any()
-    assert TOP and SUB
+def test_asan_lines_add_up_by_insurer(monkeypatch):
+    monkeypatch.setattr(asan_workbooks, "REF", os.path.join(os.path.dirname(__file__), "..", "reference"))
+    recs = [r for r in asan_workbooks.records() if r["measure"] == "gross_premium"]
+    assert recs
+    v = {(r["source"], r["company"], r["year"], r["line"]): r["value"] for r in recs}
+    for (src, co, y, line), total in v.items():
+        if line == "all_classes":
+            parts = v.get((src, co, y, "total"), 0) + v.get((src, co, y, "nl_total"), 0)
+            assert abs(parts - total) <= max(5e6, 0.01 * abs(total)), (src, co, y)

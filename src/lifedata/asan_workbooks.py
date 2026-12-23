@@ -1,7 +1,8 @@
 """ASAN (Associação de Seguradoras de Angola) member statistics by insurer and line: premiums and claims workbooks.
 
-These workbooks are circulated by the association, not published by ARSEG, so they are read only from private/asan/
-(git-ignored) or from the folder in LIFEDATA_ASAN. Without them the pipeline builds from public data alone.
+The figures are kept in reference/asan_figures.csv (kwanza, one row per insurer, line, measure and period), which every
+build reads. The workbooks themselves are not in the repository: to add a new one, put it with the earlier ones in
+private/asan/ (git-ignored) or the folder in LIFEDATA_ASAN and run `python -m lifedata.asan_workbooks`.
 
 Each insurer has a sheet: classes down, prior year and current year across, millions of kwanza, accumulated from January to
 the month in the header. The sheets 'MERCADO - ...' repeat every insurer and print the total, used here as a check.
@@ -11,7 +12,7 @@ import json
 import os
 import re
 
-from .common import ROOT, norm, strip_accents
+from .common import REF, ROOT, VALIDATION, read_csv, write_csv, norm, strip_accents
 
 FOLDER = os.environ.get("LIFEDATA_ASAN", os.path.join(ROOT, "private", "asan"))
 TOP = [(r"^VIDA$", "total"), (r"^NAO VIDA$", "nl_total"), (r"^TOTAL GERAL$", "all_classes"), (r"^INCENDIO", "nl_property"),
@@ -24,8 +25,8 @@ SUB = [("total", r"EM CASO DE VIDA", "life_survival"), ("total", r"EM CASO DE MO
 
 
 def private_config():
-    """notes.json beside the workbooks: explorer notes and known typing errors, kept private with them."""
-    p = os.path.join(FOLDER, "notes.json")
+    """Explorer notes and known typing errors in the workbooks."""
+    p = os.path.join(REF, "asan_notes.json")
     return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
 
 
@@ -60,7 +61,19 @@ def month(sh):
                  if sh.cell(i, j).ctype == 2 and 1 <= sh.cell_value(i, j) <= 12), 12)
 
 
+FIELDS = ["year", "file_year", "month", "company", "line", "measure", "value", "table_key", "source", "label"]
+
+
 def records():
+    """The stored figures."""
+    p = os.path.join(REF, "asan_figures.csv")
+    if not os.path.exists(p):
+        return []
+    return [dict(r, year=int(r["year"]), file_year=int(r["file_year"]), month=int(r["month"]), value=float(r["value"]))
+            for r in read_csv(p)]
+
+
+def read_workbooks():
     import xlrd
     out, checks = [], []
     for path in sorted(glob.glob(os.path.join(FOLDER, "*.xls"))):
@@ -120,3 +133,19 @@ def market_check(wb, claims, sums, src):
             res.append(dict(source=src, measure=meas, line=ln, year=ys[k], sum_of_insurers=round(s, 3), printed_market=round(p, 3),
                             diff=round(s - p, 3), status="ok" if abs(s - p) <= max(1, abs(p) * 0.001) else "check"))
     return res
+
+
+def main():
+    recs, checks = read_workbooks()
+    if not recs:
+        print(f"no workbooks in {FOLDER}")
+        return
+    for r in recs:
+        r["value"] = round(r["value"], 2)
+    write_csv(os.path.join(REF, "asan_figures.csv"), recs, FIELDS)
+    write_csv(os.path.join(VALIDATION, "asan_market_check.csv"), checks, list(checks[0]))
+    print(f"{len(recs)} figures; {sum(c['status'] == 'ok' for c in checks)} of {len(checks)} market totals agree")
+
+
+if __name__ == "__main__":
+    main()
