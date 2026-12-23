@@ -1,89 +1,79 @@
-# Angola Life Insurance Data
+# Angola Insurance Data
 
-Angola's life insurance business (Ramo Vida), from ARSEG's annual market reports and quarterly indicators. Renamed, merged and exited companies are kept on one continuous line, with a dated, sourced
-note for every change.
+Angola's insurance market, life and non-life, 2017 to 2025, rebuilt from the annual market reports of the regulator,
+ARSEG. Renamed, merged and exited companies sit on one continuous line, with a dated, sourced note for every change.
 
-This repository follows the method of [kenya-life-insurance](https://github.com/WillManyonga/kenya-life-insurance):
-trace every figure to its file, page or sheet, and row; check insurers against the regulator's printed
-totals; tie every printed name to one stable id. The code is shared with the other country repositories
-(`uganda-life-insurance`, `tanzania-life-insurance`, `angola-life-insurance`, `botswana-life-insurance`), so the outputs have one
-schema (see `docs/schema.md`) and can be stacked into a pan-African dataset.
+It follows the method of the Kenya repository: every figure traces to its report and page, lines are checked against
+the printed totals, and every printed name maps to one stable id. The code and output schema are shared with
+`uganda-insurance`, `tanzania-insurance` and `botswana-insurance`, so the outputs can be stacked (`docs/schema.md`).
 
-## Status
+## What is in it
 
-**Built, waiting for its first data run.** The pipeline, reference tables and explorer are in place and
-tested on mock-ups of the regulator's layouts. The first run of the **Refresh data** workflow downloads
-the regulator's files and builds the tables; `validation/SUMMARY.md` then shows what was read, and
-`docs/updating.md` explains the fixes that the first run will ask for (names, table titles, units).
+| Data | Years | Level |
+|---|---|---|
+| Gross premium and gross claims by line (life and eight non-life classes; accidents, health and travel split from 2022) | 2017–2025 | Market |
+| Claims paid by line | 2022–2025 | Market |
+| Reinsurance premium ceded by line | 2017–2024 (2025: all classes only) | Market |
+| Commission by line, direct business | 2018–2022 | Market |
+| Expenses, financial result and net result | Net result 2017–2025; the rest 2023 or 2024 onward | Market, all classes |
+| Share of premium | All classes 2017–2025; life and non-life 2023–2025 | Insurer |
+| Net result | 2022–2025 | Insurer |
 
-Expected coverage: Weak for life by insurer. Market-level Vida premium, claims and claims ratio each year; insurer shares of the whole market. Insurer-level life figures need the insurers' own annual reports (Relatório e Contas).
+**Premium by insurer is derived.** ARSEG prints only shares, so premium = printed share × printed market total. Many
+2024 and 2025 shares are rounded to 0.1 or a whole percentage point, so treat those as approximate. Claims and
+business lines by insurer are not published.
 
-## What the regulator publishes
+**Loss ratio is gross**: claims incurred before reinsurance ÷ gross written premium, the basis ARSEG uses
+(`gross_loss_ratio`). The Kenya-style risk loss ratio needs net figures and a group, individual and credit life split,
+and ARSEG publishes neither.
 
-| What | Format | Period | What it gives |
-|---|---|---|---|
-| Relatório do Mercado de Seguros, Fundos de Pensões e Mediação | PDF, one a year | 2019 report onward (with two prior years) | Market production, claims and loss ratio by class (Vida is one class), market share by insurer (all classes) |
-| Principais Indicadores Trimestrais | PDF behind each news item | 2020 onward | Market indicators for the quarter |
+## Checks
 
-ARSEG does not split Vida into individual, group and credit life. It does not publish life premium by
-insurer either: the insurer table is market share of the whole market, life and non-life together.
-Life is a small part of the Angolan market (about 2–8% of premium), and much of it is credit life
-sold with bank loans.
+`validation/arseg_lines_check.csv` adds up the lines of every table and compares them with the printed total. 34 of 35
+agree within 0.1%. The exception is in the report itself: the 2024 premium lines are 0.12% short.
 
-ARSEG's files sit behind news pages, at addresses that change, so each source is a news page and
-the pipeline follows the first report link on it.
+Known oddities in ARSEG's reports:
+- The 2021 report swaps the transport and petrochemical labels in the ceded premium table, so 2021 is read from the 2022 report.
+- In the 2022 commission table, accidents, health and travel add up to less than their printed combined figure, so the combined figure is kept.
+- Printed insurer shares add up to 103–104% in 2017–2019 and 103% in 2023. They are not rescaled.
+- Master, Sol and Tranquilidade are missing from the 2020 report, and Sol is printed as 0% in 2025.
 
-## What you get
+## Files
 
 | File | What it holds |
 |---|---|
-| `data/processed/life_annual_by_company.csv` | Per insurer, year and line: gross and net premium, claims, risk loss ratio, market share and rank |
-| `data/processed/life_market_by_line.csv` | The market per year and line, summed over insurers or as printed |
-| `data/processed/life_quarterly_by_company.csv` | Year-to-date quarterly figures, where the regulator publishes them |
-| `data/processed/life_standard.csv.gz` | Every value on a standard line and measure, in AOA and US$, with its source |
+| `data/processed/life_annual_by_company.csv` | Per insurer, year and line: premium, share, rank, net result |
+| `data/processed/life_market_by_line.csv` | The market per year and line |
+| `data/processed/life_standard.csv.gz` | Every value on a standard line and measure, in AOA and US$, with its source page |
 | `data/processed/life_consolidated.xlsx` | All of the above for Excel |
-| `data/processed/life_long.csv.gz` | Every extracted value exactly as printed, with file, page or sheet, and row |
-| `validation/SUMMARY.md` | What was downloaded, read and checked |
-| `site/index.html` | The explorer, published to GitHub Pages |
+| `reference/arseg_tables.csv` | Which page and column of each report holds which table and year |
+| `reference/arseg_items.csv` | Single figures typed in from the reports, with page |
+| `reference/corporate_events.csv` | Renames, licence withdrawals and the Global Seguros transfer |
+| `site/` | The explorer page |
 
-Money is in AOA (kwanzas as printed). US$ figures use World Bank annual average rates (`config/fx_usd.csv`).
+File names start with `life_` in every country repository, but they hold all segments. The `line` column says which:
+`total` is life, `nl_*` non-life and `all_classes` both. Money is in kwanza; US$ uses World Bank annual average rates
+(`config/fx_usd.csv`).
 
-## Risk loss ratio
+## Updating
 
-As in the Kenya repository: **claims ÷ net written premium** on the protection lines (individual life,
-group life, credit life) and on their total. Where a source prints no net premium, gross premium is
-used and `loss_ratio_basis` says so. On total life the same calculation is reported as
-`claims_ratio`; it includes maturities and surrenders where the regulator's claims figure does.
-
-## The explorer
-
-Published at `https://willmanyonga.github.io/angola-life-insurance/` once Pages is switched on (Settings → Pages →
-Source: GitHub Actions). It shows:
-- headline tiles: life premium and growth, number of insurers, top-3 share, and the risk loss ratio;
-- gross premium by business line over time;
-- risk loss ratio by line, market against any insurer;
-- market share by insurer;
-- a sortable table that also serves as the text version of the charts.
-
-## Keeping it up to date
-
-`.github/workflows/refresh.yml` runs on the 7th and 22nd of every month. It discovers new files on the
-regulator's site, downloads them, rebuilds and checks everything, and commits the result. If a name or
-layout is not recognised it opens an issue. See `docs/updating.md`.
+`.github/workflows/refresh.yml` downloads and rebuilds twice a month. ARSEG changes its page numbers every year, so a new
+annual report also needs its rows added to `reference/arseg_tables.csv`; the check file shows at once if a page or column is wrong.
 
 ```bash
-pip install -r requirements.txt
-./run_all.sh            # discover + download + build
-./run_all.sh --offline  # rebuild from files already in data/raw
+pip install -r requirements.txt     # also needs poppler (pdftotext)
+./run_all.sh --offline              # rebuild from files already in data/raw
 PYTHONPATH=src python -m pytest -q tests
 ```
 
-## Roadmap
+`src/lifedata/asan_workbooks.py` can add insurer figures by line from ASAN member workbooks. They are not public, so
+they are read only from `private/asan/`, which git ignores. To keep the results out of the repository as well, build into
+another folder with `LIFEDATA_ROOT=/some/folder`.
 
-1. **First run.** Check which report years downloaded and what `validation/table_inventory.csv` shows.
-   Quadro numbering changes between years.
-2. **Insurer annual reports.** For life by insurer, add the main insurers' Relatório e Contas (ENSA,
-   Sanlam Angola, Fidelidade, Nossa, Mundial) as a second source kind with its own table map.
-3. **Global Seguros' book.** It was split across ENSA, Nossa, Fidelidade Angola and Mundial (authorised 18 May 2026)
-   in proportions not published. If ARSEG's 2026 report or the insurers' accounts show the split, record it so their
-   organic growth can be separated from the acquired book.
+The explorer goes live at `https://willmanyonga.github.io/angola-insurance/` once Pages is switched on (Settings → Pages →
+Source: GitHub Actions).
+
+## Gaps
+
+1. ARSEG's quarterly indicators are downloaded but not read; they are infographics with few market figures.
+2. How Global Seguros' book was split across ENSA, Nossa, Fidelidade Angola and A Mundial (authorised 18 May 2026) is not published.

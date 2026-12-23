@@ -13,10 +13,14 @@
     "ytd"
   ],
   "notes": [
-    "ARSEG's market report gives life (Ramo Vida) premium, claims and loss ratio for the market as a whole; it does not split Vida into individual, group and credit life.",
-    "By insurer, ARSEG publishes market shares of the whole market (life and non-life together), shown here when no life figure by insurer exists.",
-    "Amounts are in kwanzas as printed (some years print millions: see reference/table_map.csv).",
-    "Several insurers left the market: Providência Royal (licence revoked June 2025), Triunfal (in liquidation 2025), Global Seguros (licence revoked February 2026; its book was split across ENSA, Nossa, Fidelidade Angola and Mundial from May 2026, in proportions not published, so their growth after that date is partly acquired)."
+    "Amounts are in kwanza (AOA). The loss ratio shown is gross: claims incurred before reinsurance ÷ gross written premium. That is the basis ARSEG uses. ARSEG prints no net claims or earned premium by line, so net loss, expense and combined ratios cannot be calculated.",
+    "ARSEG treats life (Ramo Vida) as one class. It does not split it into individual, group and credit life.",
+    "ARSEG gives accidents, health and travel as one figure up to 2021 and as three from 2022, so the health line starts in 2022 for the ARSEG market figures.",
+    "2021 ceded premium comes from the 2022 report, because the 2021 report swaps the labels of the transport and petrochemical rows.",
+    "Commission is available for direct business in 2018-2022 by line, and for all classes only in 2024-2025. In the 2022 commission table, accidents, health and travel add up to less than their printed combined figure, so the combined figure is kept.",
+    "In 2024 ARSEG's premium lines add up to 0.12% less than its printed total.",
+    "Sanlam figures cover Saham Angola (to April 2021), Sanlam Angola and SanlamAllianz Angola on one line.",
+    "Left the market: Triunfal (in liquidation since January 2025), Providência Royal (licence revoked June 2025) and Global Seguros (licence revoked February 2026). In May 2026 ARSEG authorised splitting Global Seguros' book across ENSA, Nossa, Fidelidade Angola and A Mundial Seguros. How it was split is not published, so part of their growth after that is acquired."
   ],
   "discover": [
     {
@@ -51,5 +55,18 @@
       "link_pattern": "owa\\.arseg\\.ao/api/v1/public/download|arseg\\.ao/media/(?!m4qfepux)[^\"'?]+\\.pdf",
       "year_from": 2020
     }
-  ]
+  ],
+  "skip_generic_pdf": true,
+  "country_module": "angola",
+  "public_notes": [
+    "ARSEG publishes premium by insurer only as market shares. Premium by insurer here is derived: printed share × printed market total. Many 2024 and 2025 shares are rounded to 0.1 or a whole percentage point, so treat insurers' premium and growth in those years as approximate.",
+    "ARSEG publishes no claims or business lines by insurer.",
+    "ARSEG's printed shares add up to 103-104% in 2017-2019 and 103% in 2023, although its total row says 100%. The insurers' derived premium is not rescaled.",
+    "Some insurers are missing from ARSEG's tables in some years: Master, Sol and Tranquilidade in 2020, and Sol in 2025 (printed as 0%). A blank does not mean the insurer wrote no business."
+  ],
+  "coverage": [
+    "Market by line: gross premium and gross claims 2017-2025, claims paid 2022-2025, ceded premium 2017-2024 (all classes for 2025).",
+    "By insurer: share of all classes 2017-2025, life and non-life 2023-2025, net result 2022-2025."
+  ],
+  "source_label": "ARSEG's published market reports"
 }

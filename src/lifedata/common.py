@@ -38,19 +38,23 @@ STANDARD_LINES = {
     "investments": ("Investment and savings", 0),
     "health": ("Health (written by life insurers)", 0),
     "other_life": ("Other life", 0),
+    "life_risk": ("Life: death benefits (risk)", 0), "life_survival": ("Life: survival benefits", 0),
     "total": ("Total life", 0),
     "all_classes": ("All classes, life and non-life (composite markets)", 0),
     # non-life (general / short-term) business and reinsurers
     "nl_motor": ("Motor", 0), "nl_property": ("Fire and property", 0), "nl_engineering": ("Engineering", 0),
     "nl_marine_aviation": ("Marine and aviation", 0), "nl_marine": ("Marine", 0), "nl_aviation": ("Aviation", 0),
     "nl_liability": ("Liability", 0), "nl_health": ("Health (general and health insurers)", 0),
-    "nl_accident": ("Personal accident", 0),
+    "nl_accident": ("Personal accident and workers' compensation", 0), "nl_workers_comp": ("of which workers' compensation", 0),
+    "nl_personal_accident": ("of which personal accident", 0), "nl_travel": ("Travel", 0),
+    "nl_other_damage": ("Other damage to property", 0),
     "nl_accident_health": ("Personal accident and health", 0), "nl_agriculture": ("Agriculture", 0),
     "nl_bonds": ("Bonds, guarantees and credit", 0), "nl_oil_gas": ("Oil and gas", 0), "nl_other": ("Other non-life", 0),
     "nl_total": ("Total non-life (general)", 0),
     "re_total": ("Total reinsurance (reinsurers)", 0),
     "medical_aid": ("Medical aid funds", 0),
 }
+DETAIL_LINES = ["nl_workers_comp", "nl_personal_accident"]  # already counted inside another line
 SEGMENT_OF_LINE = {k: ("non_life" if k.startswith("nl_") else "reinsurance" if k.startswith("re_")
                        else "medical_aid" if k == "medical_aid" else "all" if k == "all_classes" else "life")
                    for k in STANDARD_LINES}
@@ -67,6 +71,7 @@ STANDARD_MEASURES = {
     "loss_ratio_pct": "Loss / claims ratio as printed (%)",
     "net_earned_premium": "Net earned premium",
     "gross_claims": "Gross incurred claims",
+    "claims_paid": "Claims paid", "claims_provision_change": "Change in claims provision",
     "acquisition_costs": "Net acquisition costs",
     "underwriting_result": "Underwriting result",
     "investment_income": "Investment income",

@@ -1,0 +1,18 @@
+year,line,measure,value,unit,report,page,notes
+2017,all_classes,profit_after_tax,8783970,1000,2019,22,
+2018,all_classes,profit_after_tax,-17035807,1000,2019,22,
+2019,all_classes,profit_after_tax,-9877559,1000,2019,22,
+2020,all_classes,profit_after_tax,21080155,1000,2020,,Key results table
+2021,all_classes,profit_after_tax,18655393,1000,2022,37,As restated in the 2022 report (17.0 bn in the 2021 report)
+2022,all_classes,profit_after_tax,20068073,1000,2022,37,
+2023,all_classes,profit_after_tax,22008,1000000,2024,46,Updated value printed in the 2024 report
+2024,all_classes,profit_after_tax,35741,1000000,2025,47,
+2025,all_classes,profit_after_tax,46621,1000000,2025,47,
+2023,all_classes,management_expenses,102303,1000000,2024,46,Custos de estrutura (updated value)
+2024,all_classes,management_expenses,124276,1000000,2025,47,Custos de estrutura
+2025,all_classes,management_expenses,149926,1000000,2025,47,Custos de estrutura
+2024,all_classes,commission,23566,1000000,2025,53,Includes acquisition expenses
+2025,all_classes,commission,32298,1000000,2025,53,Includes acquisition expenses
+2025,all_classes,ceded_premium,173212,1000000,2025,53,
+2024,all_classes,investment_income,32298,1000000,2025,54,Resultado financeiro
+2025,all_classes,investment_income,42730,1000000,2025,54,Resultado financeiro

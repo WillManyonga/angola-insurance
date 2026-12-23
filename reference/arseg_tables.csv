@@ -1,0 +1,37 @@
+report,page,table_key,kind,measure,unit,columns,notes
+2019,13,arseg_lines,lines,gross_premium,1,2017:0|2018:1|2019:2,Prémios de seguro directo
+2019,14,arseg_lines,lines,gross_claims,1,2017:0|2018:1|2019:2,Indemnizações
+2019,16,arseg_lines,lines,ceded_premium,1,2017:0|2018:1|2019:2,Prémios de resseguro cedido
+2020,26,arseg_lines,lines,gross_premium,1000,2020:2,Quadro 3
+2020,29,arseg_lines,lines,gross_claims,1000,2020:2,Quadro 4
+2020,32,arseg_lines,lines,commission,1000,2018:0|2019:1|2020:2,Quadro 6 (direct business)
+2020,34,arseg_lines,lines,ceded_premium,1000,2020:2,Quadro 7
+2021,31,arseg_lines,lines,gross_premium,1000,2021:2,Tabela 3
+2021,33,arseg_lines,lines,gross_claims,1000,2021:2,Tabela 4
+2021,36,arseg_lines,lines,commission,1000,2021:2,Tabela 6 (direct business)
+2022,39,arseg_lines,lines,gross_premium,1000,2022:2,Tabela 4
+2022,41,arseg_lines,lines,gross_claims,1000,2022:2,Tabela 5
+2022,44,arseg_lines,lines,commission,1000,2022:2,Direct business commissions
+2022,47,arseg_lines,lines,ceded_premium,1000,2021:1|2022:2,2021 read here because the 2021 report swaps the transport and petrochemical labels
+2023,41,arseg_lines,lines,gross_premium,1000000,2023:1,Tabela 6
+2023,47,arseg_lines,lines,gross_claims,1000000,2023:1,Tabela 7
+2023,48,arseg_lines,lines,claims_paid,1000000,2022:0|2023:1,Tabela 8
+2023,52,arseg_lines,lines,ceded_premium,1000000,2023:1,Tabela 10
+2024,30,arseg_lines,lines,gross_premium,1000000,2024:1,Tabela 6
+2024,35,arseg_lines,lines,gross_claims,1000000,2024:1,Tabela 7
+2024,36,arseg_lines,lines,claims_paid,1000000,2024:1,Tabela 8
+2024,39,arseg_lines,lines,ceded_premium,1000000,2024:1,Tabela 10
+2025,37,arseg_lines,lines,gross_premium,1000000,2025:1,Tabela 6
+2025,43,arseg_lines,lines,gross_claims,1000000,2025:1,Tabela 7
+2025,44,arseg_lines,lines,claims_paid,1000000,2025:1,Tabela 8
+2019,22,arseg_shares,shares,all_classes,1,2017:0|2018:1|2019:2,Market share by insurer (all classes)
+2020,41,arseg_shares,shares,all_classes,1,2020:2,Quadro 15
+2021,45,arseg_shares,shares,all_classes,1,2021:2,Tabela 15
+2022,55,arseg_shares,shares,all_classes,1,2022:0,Quadro 17
+2023,65,arseg_shares,shares,split,1,2023:0,Tabela 19: life; non-life and market share
+2024,53,arseg_shares,shares,split,1,2024:0,Tabela 20 (shares partly rounded to 1%)
+2025,56,arseg_shares,shares,split,1,2025:0,Tabela 14 (shares partly rounded to 1%)
+2022,59,arseg_results,results,profit_after_tax,1,2022:0,Net result by insurer
+2023,66,arseg_results,results,profit_after_tax,1000000,2023:0,Tabela 20
+2024,54,arseg_results,results,profit_after_tax,1,2024:0,Tabela 21
+2025,57,arseg_results,results,profit_after_tax,1,2025:0,Ranking by net result

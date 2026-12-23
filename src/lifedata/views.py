@@ -66,6 +66,8 @@ def ratio_frame(wide):
     # All-life claims ratio on the total line: includes maturities and surrenders where the source does.
     wide["claims_ratio"] = (wide["claims"] / denom).where(wide["line"].isin(["total", "all_classes"]))
     wide["loss_ratio_basis"] = basis.where(wide["risk_loss_ratio"].notna() | wide["claims_ratio"].notna(), "")
+    if "gross_claims" in wide:  # before reinsurance: the basis ARSEG prints its loss ratios on
+        wide["gross_loss_ratio"] = wide["gross_claims"] / wide["gross_premium"].where(wide["gross_premium"] > 0)
     wide["benefits_ratio"] = wide["benefits"] / wide["gross_premium"].where(wide["gross_premium"] > 0)
     return wide
 

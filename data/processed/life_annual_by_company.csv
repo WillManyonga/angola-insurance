@@ -1,17 +1,284 @@
-company_id,stream_id,display_name,year,line,gross_premium,net_premium,claims,benefits,risk_loss_ratio,claims_ratio,loss_ratio_basis,benefits_ratio,market_share,rank
-nossa,nossa,Nossa Seguros,2023,all_classes,8437.0,,,,,,,,0.3162222738619072,1.0
-mundial,mundial,A MUSE - A Mundial Seguros,2023,all_classes,5640.4,,,,,,,,0.21140454112726104,2.0
-ensa,ensa,ENSA Seguros de Angola,2023,all_classes,5309.8,,,,,,,,0.1990135154381836,3.0
-alianca,alianca,Aliança Seguros,2023,all_classes,1669.1,,,,,,,,0.06255856315075374,4.0
-sol_seguros,sol_seguros,Sol Seguros,2023,all_classes,1612.8,,,,,,,,0.0604484157027953,5.0
-bic_seguros,bic_seguros,BIC Seguros,2023,all_classes,1586.7,,,,,,,,0.05947017683260498,6.0
-tranquilidade_ao,tranquilidade_ao,Tranquilidade - Corporação Angolana de Seguros,2023,all_classes,1270.2,,,,,,,,0.04760762501592919,7.0
-fidelidade_angola,fidelidade_angola,Fidelidade Angola (formerly Universal Seguros),2023,all_classes,590.9,,,,,,,,0.022147178099443044,8.0
-protteja,protteja,Protteja Seguros,2023,all_classes,344.7,,,,,,,,0.01291949956147913,9.0
-stas,stas,STAS Seguros,2023,all_classes,125.6,,,,,,,,0.004707540310187927,10.0
-fortaleza,fortaleza,Fortaleza Seguros,2023,all_classes,71.3,,,,,,,,0.0026723536951942612,11.0
-prudencial,prudencial,Prudencial Seguros,2023,all_classes,22.1,,,,,,,,0.000828317204260774,12.0
-confianca,confianca,Confiança Seguros,2023,all_classes,-100.5,,,,,,,,,
-giant_magic,giant_magic,Giant Magic Seguros,2023,all_classes,-165.8,,,,,,,,,
-global_seguros,global_seguros,Global Seguros,2023,all_classes,-1526.4,,,,,,,,,
-sanlam_angola,sanlam_angola,SanlamAllianz Angola (Sanlam Angola Seguros from April 2021; formerly Saham Angola Seguros),2023,all_classes,-3584.4,,,,,,,,,
+company_id,stream_id,display_name,year,line,gross_premium,profit_after_tax,net_premium,claims,benefits,risk_loss_ratio,claims_ratio,loss_ratio_basis,benefits_ratio,market_share,rank
+ensa,ensa,ENSA Seguros de Angola,2017,all_classes,44228837996.288,,,,,,,,,0.35716428357164287,1.0
+sanlam_angola,sanlam_angola,SanlamAllianz Angola (formerly Saham),2017,all_classes,18028328141.824,,,,,,,,,0.14558544145585442,2.0
+fidelidade_angola,fidelidade_angola,Fidelidade Angola (formerly Universal Seguros),2017,all_classes,13248840049.28,,,,,,,,,0.10698930106989302,3.0
+nossa,nossa,Nossa Seguros,2017,all_classes,9719943400.64,,,,,,,,,0.0784921507849215,4.0
+global_seguros,global_seguros,Global Seguros,2017,all_classes,8816050574.848,,,,,,,,,0.07119288071192881,5.0
+super_seguros,super_seguros,Super Seguros,2017,all_classes,6834915614.208,,,,,,,,,0.055194480551944806,6.0
+bonws,bonws,Bonws Seguros,2017,all_classes,4197529697.856,,,,,,,,,0.033896610338966106,7.0
+tranquilidade_ao,tranquilidade_ao,Tranquilidade - Corporação Angolana de Seguros,2017,all_classes,3454604087.616,,,,,,,,,0.027897210278972105,8.0
+mundial,mundial,A MUSE - A Mundial Seguros,2017,all_classes,2946938253.952,,,,,,,,,0.023797620237976203,9.0
+bic_seguros,bic_seguros,BIC Seguros,2017,all_classes,2934556160.4480004,,,,,,,,,0.023697630236976307,10.0
+fortaleza,fortaleza,Fortaleza Seguros,2017,all_classes,2686914290.368,,,,,,,,,0.0216978302169783,11.0
+prudencial,prudencial,Prudencial Seguros,2017,all_classes,2575475448.832,,,,,,,,,0.0207979202079792,12.0
+liberty_trevo,liberty_trevo,Liberty & Trevo (Angola),2017,all_classes,1324884004.9280002,,,,,,,,,0.010698930106989303,13.0
+protteja,protteja,Protteja Seguros,2017,all_classes,1238209350.4,,,,,,,,,0.009999000099990002,14.0
+confianca,confianca,Confiança Seguros,2017,all_classes,1213445163.392,,,,,,,,,0.009799020097990201,15.0
+providencia_royal,providencia_royal,Providência Royal Seguros,2017,all_classes,260023963.584,,,,,,,,,0.0020997900209979003,16.0
+alianca,alianca,Aliança Seguros,2017,all_classes,123820935.04,,,,,,,,,0.000999900009999,17.0
+ensa,ensa,ENSA Seguros de Angola,2018,all_classes,47702728009.9878,,,,,,,,,0.3413317336532693,1.0
+sanlam_angola,sanlam_angola,SanlamAllianz Angola (formerly Saham),2018,all_classes,21587789916.6465,,,,,,,,,0.15446910617876422,2.0
+fidelidade_angola,fidelidade_angola,Fidelidade Angola (formerly Universal Seguros),2018,all_classes,14308023867.0848,,,,,,,,,0.10237952409518096,3.0
+nossa,nossa,Nossa Seguros,2018,all_classes,11862804944.4873,,,,,,,,,0.08488302339532093,4.0
+global_seguros,global_seguros,Global Seguros,2018,all_classes,9389640662.7744,,,,,,,,,0.06718656268746251,5.0
+bic_seguros,bic_seguros,BIC Seguros,2018,all_classes,5742771298.214701,,,,,,,,,0.04109178164367126,6.0
+prudencial,prudencial,Prudencial Seguros,2018,all_classes,5183864115.9067,,,,,,,,,0.03709258148370326,7.0
+tranquilidade_ao,tranquilidade_ao,Tranquilidade - Corporação Angolana de Seguros,2018,all_classes,4778656408.7334,,,,,,,,,0.03419316136772645,8.0
+bonws,bonws,Bonws Seguros,2018,all_classes,4764683729.1757,,,,,,,,,0.03409318136372725,9.0
+fortaleza,fortaleza,Fortaleza Seguros,2018,all_classes,3535087928.0981,,,,,,,,,0.025294941011797637,10.0
+mundial,mundial,A MUSE - A Mundial Seguros,2018,all_classes,2668781795.5207,,,,,,,,,0.01909618076384723,11.0
+protteja,protteja,Protteja Seguros,2018,all_classes,2095901933.655,,,,,,,,,0.014997000599880022,12.0
+providencia_royal,providencia_royal,Providência Royal Seguros,2018,all_classes,1676721546.924,,,,,,,,,0.011997600479904018,13.0
+confianca,confianca,Confiança Seguros,2018,all_classes,1341377237.5391998,,,,,,,,,0.009598080383923213,14.0
+stas,stas,STAS Seguros,2018,all_classes,1271513839.7507,,,,,,,,,0.009098180363927214,15.0
+liberty_trevo,liberty_trevo,Liberty & Trevo (Angola),2018,all_classes,894251491.6928,,,,,,,,,0.00639872025594881,16.0
+alianca,alianca,Aliança Seguros,2018,all_classes,530961823.1926,,,,,,,,,0.0037992401519696055,17.0
+sol_seguros,sol_seguros,Sol Seguros,2018,all_classes,195617513.8078,,,,,,,,,0.001399720055988802,18.0
+super_seguros,super_seguros,Super Seguros,2018,all_classes,139726795.577,,,,,,,,,0.0009998000399920014,19.0
+garantia,garantia,Garantia Seguros,2018,all_classes,69863397.7885,,,,,,,,,0.0004999000199960007,20.0
+giant_magic,giant_magic,Giant Magic Seguros,2018,all_classes,13972679.5577,,,,,,,,,9.998000399920016e-05,21.0
+ensa,ensa,ENSA Seguros de Angola,2019,all_classes,63801597901.2672,,,,,,,,,0.34959999999999997,1.0
+sanlam_angola,sanlam_angola,SanlamAllianz Angola (formerly Saham),2019,all_classes,24892843117.0848,,,,,,,,,0.1364,2.0
+fidelidade_angola,fidelidade_angola,Fidelidade Angola (formerly Universal Seguros),2019,all_classes,22337859219.4368,,,,,,,,,0.1224,3.0
+nossa,nossa,Nossa Seguros,2019,all_classes,19107629577.4104,,,,,,,,,0.1047,4.0
+global_seguros,global_seguros,Global Seguros,2019,all_classes,9216191916.516,,,,,,,,,0.0505,5.0
+bic_seguros,bic_seguros,BIC Seguros,2019,all_classes,7336453763.246399,,,,,,,,,0.04019999999999999,6.0
+tranquilidade_ao,tranquilidade_ao,Tranquilidade - Corporação Angolana de Seguros,2019,all_classes,6040711929.439199,,,,,,,,,0.0331,7.0
+prudencial,prudencial,Prudencial Seguros,2019,all_classes,5566214919.875999,,,,,,,,,0.030499999999999996,8.0
+fortaleza,fortaleza,Fortaleza Seguros,2019,all_classes,4598971015.7664,,,,,,,,,0.0252,9.0
+mundial,mundial,A MUSE - A Mundial Seguros,2019,all_classes,3668226881.6232,,,,,,,,,0.0201,10.0
+bonws,bonws,Bonws Seguros,2019,all_classes,3211979757.0432,,,,,,,,,0.0176,11.0
+stas,stas,STAS Seguros,2019,all_classes,2883481827.3456,,,,,,,,,0.0158,12.0
+protteja,protteja,Protteja Seguros,2019,all_classes,2390734932.7992,,,,,,,,,0.0131,13.0
+alianca,alianca,Aliança Seguros,2019,all_classes,1989237463.1688,,,,,,,,,0.0109,14.0
+liberty_trevo,liberty_trevo,Liberty & Trevo (Angola),2019,all_classes,1751988958.3872,,,,,,,,,0.009600000000000001,15.0
+sol_seguros,sol_seguros,Sol Seguros,2019,all_classes,1551240223.572,,,,,,,,,0.0085,16.0
+providencia_royal,providencia_royal,Providência Royal Seguros,2019,all_classes,693495629.3616,,,,,,,,,0.0038000000000000004,17.0
+confianca,confianca,Confiança Seguros,2019,all_classes,364997699.664,,,,,,,,,0.002,18.0
+giant_magic,giant_magic,Giant Magic Seguros,2019,all_classes,328497929.6976,,,,,,,,,0.0018,19.0
+triunfal,triunfal,Triunfal Seguros,2019,all_classes,273748274.748,,,,,,,,,0.0015000000000000002,20.0
+master_seguros,master_seguros,Master Seguros,2019,all_classes,255498389.76480004,,,,,,,,,0.0014000000000000002,21.0
+super_seguros,super_seguros,Super Seguros,2019,all_classes,109499309.8992,,,,,,,,,0.0006000000000000001,22.0
+garantia,garantia,Garantia Seguros,2019,all_classes,72999539.93280001,,,,,,,,,0.0004000000000000001,23.0
+internacional,internacional,Internacional Seguros,2019,all_classes,54749654.9496,,,,,,,,,0.00030000000000000003,24.0
+ensa,ensa,ENSA Seguros de Angola,2020,all_classes,84604429214.50002,,,,,,,,,0.378062193780622,1.0
+sanlam_angola,sanlam_angola,SanlamAllianz Angola (formerly Saham),2020,all_classes,30789657392.0,,,,,,,,,0.13758624137586242,2.0
+fidelidade_angola,fidelidade_angola,Fidelidade Angola (formerly Universal Seguros),2020,all_classes,29089065850.0,,,,,,,,,0.12998700129987,3.0
+nossa,nossa,Nossa Seguros,2020,all_classes,25262734880.5,,,,,,,,,0.11288871112888711,4.0
+bic_seguros,bic_seguros,BIC Seguros,2020,all_classes,10293054070.0,,,,,,,,,0.045995400459954004,5.0
+global_seguros,global_seguros,Global Seguros,2020,all_classes,7876423984.0,,,,,,,,,0.03519648035196481,6.0
+alianca,alianca,Aliança Seguros,2020,all_classes,7160385440.0,,,,,,,,,0.031996800319968,7.0
+prudencial,prudencial,Prudencial Seguros,2020,all_classes,5840189374.5,,,,,,,,,0.026097390260973904,8.0
+fortaleza,fortaleza,Fortaleza Seguros,2020,all_classes,5549298716.0,,,,,,,,,0.024797520247975203,9.0
+mundial,mundial,A MUSE - A Mundial Seguros,2020,all_classes,4385736082.0,,,,,,,,,0.019598040195980403,10.0
+stas,stas,STAS Seguros,2020,all_classes,4363359877.5,,,,,,,,,0.019498050194980503,11.0
+protteja,protteja,Protteja Seguros,2020,all_classes,3647321333.5,,,,,,,,,0.016298370162983702,12.0
+liberty_trevo,liberty_trevo,Liberty & Trevo (Angola),2020,all_classes,2371877677.0,,,,,,,,,0.0105989401059894,13.0
+confianca,confianca,Confiança Seguros,2020,all_classes,738414748.5,,,,,,,,,0.0032996700329967,14.0
+providencia_royal,providencia_royal,Providência Royal Seguros,2020,all_classes,693662339.5,,,,,,,,,0.0030996900309969004,15.0
+bonws,bonws,Bonws Seguros,2020,all_classes,648909930.5,,,,,,,,,0.0028997100289971,16.0
+triunfal,triunfal,Triunfal Seguros,2020,all_classes,335643067.5,,,,,,,,,0.0014998500149985001,17.0
+internacional,internacional,Internacional Seguros,2020,all_classes,89504818.0,,,,,,,,,0.00039996000399960006,18.0
+giant_magic,giant_magic,Giant Magic Seguros,2020,all_classes,44752409.0,,,,,,,,,0.00019998000199980003,19.0
+ensa,ensa,ENSA Seguros de Angola,2021,all_classes,97756971569.1,,,,,,,,,0.35197039407881575,1.0
+nossa,nossa,Nossa Seguros,2021,all_classes,36169246087.8,,,,,,,,,0.13022604520904182,2.0
+sanlam_angola,sanlam_angola,SanlamAllianz Angola (formerly Saham),2021,all_classes,35252514044.1,,,,,,,,,0.1269253850770154,3.0
+fidelidade_angola,fidelidade_angola,Fidelidade Angola (formerly Universal Seguros),2021,all_classes,31113329968.0,,,,,,,,,0.11202240448089618,4.0
+bic_seguros,bic_seguros,BIC Seguros,2021,all_classes,12945367647.400002,,,,,,,,,0.04660932186437288,5.0
+alianca,alianca,Aliança Seguros,2021,all_classes,12167534398.2,,,,,,,,,0.04380876175235047,6.0
+protteja,protteja,Protteja Seguros,2021,all_classes,9028421642.5,,,,,,,,,0.03250650130026005,7.0
+fortaleza,fortaleza,Fortaleza Seguros,2021,all_classes,8861743089.099998,,,,,,,,,0.031906381276255245,8.0
+global_seguros,global_seguros,Global Seguros,2021,all_classes,6722701653.8,,,,,,,,,0.024204840968193638,9.0
+prudencial,prudencial,Prudencial Seguros,2021,all_classes,5361493467.7,,,,,,,,,0.01930386077215443,10.0
+stas,stas,STAS Seguros,2021,all_classes,5333713708.799999,,,,,,,,,0.019203840768153627,11.0
+mundial,mundial,A MUSE - A Mundial Seguros,2021,all_classes,4444761424.0,,,,,,,,,0.016003200640128026,12.0
+tranquilidade_ao,tranquilidade_ao,Tranquilidade - Corporação Angolana de Seguros,2021,all_classes,4444761424.0,,,,,,,,,0.016003200640128026,12.0
+sol_seguros,sol_seguros,Sol Seguros,2021,all_classes,3389130585.8,,,,,,,,,0.01220244048809762,14.0
+liberty_trevo,liberty_trevo,Liberty & Trevo (Angola),2021,all_classes,2805755648.9,,,,,,,,,0.010102020404080815,15.0
+triunfal,triunfal,Triunfal Seguros,2021,all_classes,777833249.2000002,,,,,,,,,0.002800560112022405,16.0
+giant_magic,giant_magic,Giant Magic Seguros,2021,all_classes,583374936.9,,,,,,,,,0.002100420084016803,17.0
+providencia_royal,providencia_royal,Providência Royal Seguros,2021,all_classes,416696383.5,,,,,,,,,0.0015003000600120023,18.0
+confianca,confianca,Confiança Seguros,2021,all_classes,166678553.39999998,,,,,,,,,0.0006001200240048009,19.0
+ensa,ensa,ENSA Seguros de Angola,2022,all_classes,94417523793.5,5312589860.84,,,,,,,,0.30186981301869814,1.0
+nossa,nossa,Nossa Seguros,2022,all_classes,44315876520.5,6840826938.81,,,,,,,,0.1416858314168583,2.0
+fidelidade_angola,fidelidade_angola,Fidelidade Angola (formerly Universal Seguros),2022,all_classes,36810011760.5,1768706266.0,,,,,,,,0.11768823117688232,3.0
+sanlam_angola,sanlam_angola,SanlamAllianz Angola (formerly Saham),2022,all_classes,34214233531.0,784820784.04,,,,,,,,0.10938906109389061,4.0
+mundial,mundial,A MUSE - A Mundial Seguros,2022,all_classes,19171229574.5,389872753.0,,,,,,,,0.06129387061293871,5.0
+bic_seguros,bic_seguros,BIC Seguros,2022,all_classes,13135263330.0,1253744272.0,,,,,,,,0.041995800419958006,6.0
+alianca,alianca,Aliança Seguros,2022,all_classes,11383894886.0,-421286135.72,,,,,,,,0.036396360363963605,7.0
+fortaleza,fortaleza,Fortaleza Seguros,2022,all_classes,8881939966.0,212644278.42,,,,,,,,0.028397160283971604,8.0
+global_seguros,global_seguros,Global Seguros,2022,all_classes,8725567783.5,-438787983.46,,,,,,,,0.027897210278972105,9.0
+protteja,protteja,Protteja Seguros,2022,all_classes,8663018910.5,403457900.0,,,,,,,,0.027697230276972302,10.0
+stas,stas,STAS Seguros,2022,all_classes,8600470037.5,143918228.59,,,,,,,,0.027497250274972504,11.0
+liberty_trevo,liberty_trevo,Liberty & Trevo (Angola),2022,all_classes,6067240681.0,179767424.3,,,,,,,,0.0193980601939806,12.0
+tranquilidade_ao,tranquilidade_ao,Tranquilidade - Corporação Angolana de Seguros,2022,all_classes,5066458713.000001,2789013917.21,,,,,,,,0.016198380161983803,13.0
+prudencial,prudencial,Prudencial Seguros,2022,all_classes,4503518856.0,-597205614.81,,,,,,,,0.0143985601439856,14.0
+sol_seguros,sol_seguros,Sol Seguros,2022,all_classes,4440969983.0,2350780473.0,,,,,,,,0.014198580141985802,15.0
+giant_magic,giant_magic,Giant Magic Seguros,2022,all_classes,2376857174.0,14120966.79,,,,,,,,0.007599240075992401,16.0
+providencia_royal,providencia_royal,Providência Royal Seguros,2022,all_classes,906958658.5,-55829975.56,,,,,,,,0.0028997100289971,17.0
+triunfal,triunfal,Triunfal Seguros,2022,all_classes,875684222.0000001,188555943.0,,,,,,,,0.002799720027997201,18.0
+confianca,confianca,Confiança Seguros,2022,all_classes,156372182.5,-38836816.09,,,,,,,,0.0004999500049995,19.0
+super_seguros,super_seguros,Super Seguros,2022,all_classes,62548873.0,-511259897.05,,,,,,,,0.00019998000199980003,20.0
+unisaude,unisaude,UniSaúde Seguros,2022,all_classes,,51356933.63,,,,,,,,,
+ensa,ensa,ENSA Seguros de Angola,2023,all_classes,99116316000.0,5284000000.0,,,,,,,,0.2537429515846782,1.0
+nossa,nossa,Nossa Seguros,2023,all_classes,55938058800.00001,8396000000.0,,,,,,,,0.14320435543457127,2.0
+fidelidade_angola,fidelidade_angola,Fidelidade Angola (formerly Universal Seguros),2023,all_classes,48077109600.0,588000000.0,,,,,,,,0.12307991444682093,3.0
+mundial,mundial,A MUSE - A Mundial Seguros,2023,all_classes,41013648000.00001,5613000000.0,,,,,,,,0.10499708341434962,4.0
+sanlam_angola,sanlam_angola,SanlamAllianz Angola (formerly Saham),2023,all_classes,36190746800.0,-3567000000.0,,,,,,,,0.09265020416099552,5.0
+alianca,alianca,Aliança Seguros,2023,all_classes,18532092800.0,1661000000.0,,,,,,,,0.047443126579817224,6.0
+bic_seguros,bic_seguros,BIC Seguros,2023,all_classes,15569995999.999998,1579000000.0,,,,,,,,0.03986000388878086,7.0
+global_seguros,global_seguros,Global Seguros,2023,all_classes,11316728800.0,-1519000000.0,,,,,,,,0.028971417460626092,8.0
+fortaleza,fortaleza,Fortaleza Seguros,2023,all_classes,11202802000.0,71000000.0,,,,,,,,0.028679758895586233,9.0
+protteja,protteja,Protteja Seguros,2023,all_classes,9683778000.0,343000000.0,,,,,,,,0.0247909780283881,10.0
+prudencial,prudencial,Prudencial Seguros,2023,all_classes,6190022799.999999,22000000.0,,,,,,,,0.015846782033832392,11.0
+tranquilidade_ao,tranquilidade_ao,Tranquilidade - Corporação Angolana de Seguros,2023,all_classes,6152047200.000001,1264000000.0,,,,,,,,0.015749562512152444,12.0
+sol_seguros,sol_seguros,Sol Seguros,2023,all_classes,6114071600.0,1605000000.0,,,,,,,,0.01565234299047249,13.0
+stas,stas,STAS Seguros,2023,all_classes,5886218000.0,125000000.0,,,,,,,,0.015069025860392767,14.0
+liberty_trevo,liberty_trevo,Liberty & Trevo (Angola),2023,all_classes,5354559600.0,84000000.0,,,,,,,,0.01370795255687342,15.0
+viva,viva,Viva Seguros,2023,all_classes,4557072000.0,-1184000000.0,,,,,,,,0.0116663426015944,16.0
+giant_magic,giant_magic,Giant Magic Seguros,2023,all_classes,3873511200.000001,-165000000.0,,,,,,,,0.009916391211355242,17.0
+confianca,confianca,Confiança Seguros,2023,all_classes,2962096800.0,-100000000.0,,,,,,,,0.00758312269103636,18.0
+unisaude,unisaude,UniSaúde Seguros,2023,all_classes,1253194800.0,137000000.0,,,,,,,,0.00320824421543846,19.0
+providencia_royal,providencia_royal,Providência Royal Seguros,2023,all_classes,873438800.0,-51000000.0,,,,,,,,0.002236048998638927,20.0
+super_seguros,super_seguros,Super Seguros,2023,all_classes,759512000.0,310000000.0,,,,,,,,0.0019443904335990666,21.0
+alianca,alianca,Aliança Seguros,2023,nl_total,18548824000.0,,,,,,,,,,
+bic_seguros,bic_seguros,BIC Seguros,2023,nl_total,14110355400.0,,,,,,,,,,
+confianca,confianca,Confiança Seguros,2023,nl_total,2981061000.0000005,,,,,,,,,,
+ensa,ensa,ENSA Seguros de Angola,2023,nl_total,98275644300.0,,,,,,,,,,
+fidelidade_angola,fidelidade_angola,Fidelidade Angola (formerly Universal Seguros),2023,nl_total,45808970700.0,,,,,,,,,,
+fortaleza,fortaleza,Fortaleza Seguros,2023,nl_total,11129294400.0,,,,,,,,,,
+giant_magic,giant_magic,Giant Magic Seguros,2023,nl_total,3378535800.0000005,,,,,,,,,,
+global_seguros,global_seguros,Global Seguros,2023,nl_total,11294908900.0,,,,,,,,,,
+liberty_trevo,liberty_trevo,Liberty & Trevo (Angola),2023,nl_total,5365909800.000001,,,,,,,,,,
+mundial,mundial,A MUSE - A Mundial Seguros,2023,nl_total,5763384600.0,,,,,,,,,,
+nossa,nossa,Nossa Seguros,2023,nl_total,51903584300.0,,,,,,,,,,
+protteja,protteja,Protteja Seguros,2023,nl_total,9705009700.000002,,,,,,,,,,
+providencia_royal,providencia_royal,Providência Royal Seguros,2023,nl_total,894318300.0,,,,,,,,,,
+prudencial,prudencial,Prudencial Seguros,2023,nl_total,6193982300.0,,,,,,,,,,
+sanlam_angola,sanlam_angola,SanlamAllianz Angola (formerly Saham),2023,nl_total,32526687800.000004,,,,,,,,,,
+sol_seguros,sol_seguros,Sol Seguros,2023,nl_total,5233418200.000001,,,,,,,,,,
+stas,stas,STAS Seguros,2023,nl_total,5465278500.0,,,,,,,,,,
+super_seguros,super_seguros,Super Seguros,2023,nl_total,728703800.0,,,,,,,,,,
+tranquilidade_ao,tranquilidade_ao,Tranquilidade - Corporação Angolana de Seguros,2023,nl_total,6094613600.0,,,,,,,,,,
+unisaude,unisaude,UniSaúde Seguros,2023,nl_total,1258670200.0,,,,,,,,,,
+viva,viva,Viva Seguros,2023,nl_total,4074116700.0,,,,,,,,,,
+mundial,mundial,A MUSE - A Mundial Seguros,2023,total,34906190400.0,,,,,,,,,0.706026698076168,1.0
+nossa,nossa,Nossa Seguros,2023,total,4090910400.0,,,,,,,,,0.08274440518256773,2.0
+sanlam_angola,sanlam_angola,SanlamAllianz Angola (formerly Saham),2023,total,3683275200.0,,,,,,,,,0.07449941107184924,3.0
+fidelidade_angola,fidelidade_angola,Fidelidade Angola (formerly Universal Seguros),2023,total,2319638400.0,,,,,,,,,0.046917942677659995,4.0
+bic_seguros,bic_seguros,BIC Seguros,2023,total,1480104000.0,,,,,,,,,0.029937180997251667,5.0
+ensa,ensa,ENSA Seguros de Angola,2023,total,970560000.0,,,,,,,,,0.01963093835885355,6.0
+sol_seguros,sol_seguros,Sol Seguros,2023,total,912326400.0,,,,,,,,,0.01845308205732234,7.0
+viva,viva,Viva Seguros,2023,total,490132800.0,,,,,,,,,0.009913623871221045,8.0
+stas,stas,STAS Seguros,2023,total,407635200.0,,,,,,,,,0.008244994110718492,9.0
+fortaleza,fortaleza,Fortaleza Seguros,2023,total,63086400.0,,,,,,,,,0.001276010993325481,10.0
+global_seguros,global_seguros,Global Seguros,2023,total,48528000.0,,,,,,,,,0.0009815469179426776,11.0
+tranquilidade_ao,tranquilidade_ao,Tranquilidade - Corporação Angolana de Seguros,2023,total,43675200.0,,,,,,,,,0.0008833922261484099,12.0
+alianca,alianca,Aliança Seguros,2023,total,24264000.0,,,,,,,,,0.0004907734589713388,13.0
+ensa,ensa,ENSA Seguros de Angola,2024,all_classes,124329140000.0,8051662645.0,,,,,,,,0.2621496269409155,1.0
+nossa,nossa,Nossa Seguros,2024,all_classes,76510240000.0,10922990550.0,,,,,,,,0.1613228473482557,2.0
+fidelidade_angola,fidelidade_angola,Fidelidade Angola (formerly Universal Seguros),2024,all_classes,52600790000.0,-1470331171.0,,,,,,,,0.11090945755192579,3.0
+sanlam_angola,sanlam_angola,SanlamAllianz Angola (formerly Saham),2024,all_classes,43037010000.0,-1817594025.0,,,,,,,,0.09074410163339383,4.0
+viva,viva,Viva Seguros,2024,all_classes,28691340000.0,1035206866.0,,,,,,,,0.060496067755595885,5.0
+mundial,mundial,A MUSE - A Mundial Seguros,2024,all_classes,23909450000.0,12869000825.0,,,,,,,,0.05041338979632991,6.0
+alianca,alianca,Aliança Seguros,2024,all_classes,19127560000.0,1299616773.0,,,,,,,,0.04033071183706392,7.0
+bic_seguros,bic_seguros,BIC Seguros,2024,all_classes,17214804000.000004,1603138609.0,,,,,,,,0.03629764065335754,8.0
+protteja,protteja,Protteja Seguros,2024,all_classes,14345670000.0,392772429.0,,,,,,,,0.030248033877797943,9.0
+fortaleza,fortaleza,Fortaleza Seguros,2024,all_classes,12911103000.000002,88593933.0,,,,,,,,0.027223230490018152,10.0
+global_seguros,global_seguros,Global Seguros,2024,all_classes,9563780000.0,-1218432912.0,,,,,,,,0.02016535591853196,11.0
+prudencial,prudencial,Prudencial Seguros,2024,all_classes,9085591000.0,40843209.0,,,,,,,,0.019157088122605363,12.0
+liberty_trevo,liberty_trevo,Liberty & Trevo (Angola),2024,all_classes,8129213000.000001,559401114.0,,,,,,,,0.01714055253075217,13.0
+sol_seguros,sol_seguros,Sol Seguros,2024,all_classes,7651024000.0,2125729406.0,,,,,,,,0.01613228473482557,14.0
+stas,stas,STAS Seguros,2024,all_classes,7555386200.000001,81323560.0,,,,,,,,0.015930631175640253,15.0
+tranquilidade_ao,tranquilidade_ao,Tranquilidade - Corporação Angolana de Seguros,2024,all_classes,6216457000.000001,1783420561.0,,,,,,,,0.013107481347045778,16.0
+giant_magic,giant_magic,Giant Magic Seguros,2024,all_classes,5260079000.000001,130131690.0,,,,,,,,0.011090945755192582,17.0
+unisaude,unisaude,UniSaúde Seguros,2024,all_classes,4781890000.0,-35740684.0,,,,,,,,0.01008267795926598,18.0
+confianca,confianca,Confiança Seguros,2024,all_classes,1912756000.0,-136178259.0,,,,,,,,0.004033071183706392,19.0
+super_seguros,super_seguros,Super Seguros,2024,all_classes,956378000.0,-379083202.0,,,,,,,,0.002016535591853196,20.0
+providencia_royal,providencia_royal,Providência Royal Seguros,2024,all_classes,478189000.0,-375806910.0,,,,,,,,0.001008267795926598,21.0
+alianca,alianca,Aliança Seguros,2024,nl_total,17886240000.0,,,,,,,,,,
+bic_seguros,bic_seguros,BIC Seguros,2024,nl_total,15650460000.000002,,,,,,,,,,
+confianca,confianca,Confiança Seguros,2024,nl_total,2235780000.0,,,,,,,,,,
+ensa,ensa,ENSA Seguros de Angola,2024,nl_total,120732120000.00002,,,,,,,,,,
+fidelidade_angola,fidelidade_angola,Fidelidade Angola (formerly Universal Seguros),2024,nl_total,49187160000.0,,,,,,,,,,
+fortaleza,fortaleza,Fortaleza Seguros,2024,nl_total,12967524000.0,,,,,,,,,,
+giant_magic,giant_magic,Giant Magic Seguros,2024,nl_total,5365872000.0,,,,,,,,,,
+global_seguros,global_seguros,Global Seguros,2024,nl_total,8943120000.0,,,,,,,,,,
+liberty_trevo,liberty_trevo,Liberty & Trevo (Angola),2024,nl_total,8048808000.000001,,,,,,,,,,
+mundial,mundial,A MUSE - A Mundial Seguros,2024,nl_total,8495964000.0,,,,,,,,,,
+nossa,nossa,Nossa Seguros,2024,nl_total,71544960000.0,,,,,,,,,,
+protteja,protteja,Protteja Seguros,2024,nl_total,13414680000.0,,,,,,,,,,
+providencia_royal,providencia_royal,Providência Royal Seguros,2024,nl_total,447156000.0,,,,,,,,,,
+prudencial,prudencial,Prudencial Seguros,2024,nl_total,8943120000.0,,,,,,,,,,
+sanlam_angola,sanlam_angola,SanlamAllianz Angola (formerly Saham),2024,nl_total,40244040000.0,,,,,,,,,,
+sol_seguros,sol_seguros,Sol Seguros,2024,nl_total,6707340000.0,,,,,,,,,,
+stas,stas,STAS Seguros,2024,nl_total,7601652000.000001,,,,,,,,,,
+super_seguros,super_seguros,Super Seguros,2024,nl_total,894312000.0,,,,,,,,,,
+tranquilidade_ao,tranquilidade_ao,Tranquilidade - Corporação Angolana de Seguros,2024,nl_total,5813028000.000001,,,,,,,,,,
+unisaude,unisaude,UniSaúde Seguros,2024,nl_total,4471560000.0,,,,,,,,,,
+viva,viva,Viva Seguros,2024,nl_total,26829360000.0,,,,,,,,,,
+mundial,mundial,A MUSE - A Mundial Seguros,2024,total,14585510000.0,,,,,,,,,0.47074896159790225,1.0
+nossa,nossa,Nossa Seguros,2024,total,6206600000.0,,,,,,,,,0.20031870706293714,2.0
+sanlam_angola,sanlam_angola,SanlamAllianz Angola (formerly Saham),2024,total,3723960000.0,,,,,,,,,0.12019122423776228,3.0
+fidelidade_angola,fidelidade_angola,Fidelidade Angola (formerly Universal Seguros),2024,total,2482640000.0,,,,,,,,,0.08012748282517486,4.0
+bic_seguros,bic_seguros,BIC Seguros,2024,total,1241320000.0,,,,,,,,,0.04006374141258743,5.0
+ensa,ensa,ENSA Seguros de Angola,2024,total,930990000.0,,,,,,,,,0.03004780605944057,6.0
+sol_seguros,sol_seguros,Sol Seguros,2024,total,930990000.0,,,,,,,,,0.03004780605944057,6.0
+viva,viva,Viva Seguros,2024,total,620660000.0,,,,,,,,,0.020031870706293715,8.0
+tranquilidade_ao,tranquilidade_ao,Tranquilidade - Corporação Angolana de Seguros,2024,total,93099000.0,,,,,,,,,0.003004780605944057,9.0
+global_seguros,global_seguros,Global Seguros,2024,total,77582500.0,,,,,,,,,0.0025039838382867143,10.0
+fortaleza,fortaleza,Fortaleza Seguros,2024,total,58962700.0,,,,,,,,,0.0019030277170979028,11.0
+alianca,alianca,Aliança Seguros,2024,total,31033000.0,,,,,,,,,0.0010015935353146856,12.0
+stas,stas,STAS Seguros,2024,total,155165.0,,,,,,,,,5.007967676573428e-06,13.0
+confianca,confianca,Confiança Seguros,2024,total,124132.0,,,,,,,,,4.006374141258743e-06,14.0
+ensa,ensa,ENSA Seguros de Angola,2025,all_classes,156184200000.0,6360909416.0,,,,,,,,0.2703785299419187,1.0
+nossa,nossa,Nossa Seguros,2025,all_classes,115692000000.0,13317325736.0,,,,,,,,0.2002803925495694,2.0
+sanlam_angola,sanlam_angola,SanlamAllianz Angola (formerly Saham),2025,all_classes,53796780000.00001,1500709934.0,,,,,,,,0.09313038253554978,3.0
+fidelidade_angola,fidelidade_angola,Fidelidade Angola (formerly Universal Seguros),2025,all_classes,52639860000.0,1405861410.0,,,,,,,,0.09112757861005408,4.0
+viva,viva,Viva Seguros,2025,all_classes,34707600000.0,2230345221.0,,,,,,,,0.06008411776487082,5.0
+mundial,mundial,A MUSE - A Mundial Seguros,2025,all_classes,25452240000.000004,15870783768.0,,,,,,,,0.044061686360905274,6.0
+protteja,protteja,Protteja Seguros,2025,all_classes,23138400000.0,743605393.0,,,,,,,,0.04005607850991388,7.0
+bic_seguros,bic_seguros,BIC Seguros,2025,all_classes,19667640000.0,315638828.0,,,,,,,,0.034047666733426796,8.0
+alianca,alianca,Aliança Seguros,2025,all_classes,17932260000.0,2076757948.0,,,,,,,,0.031043460845183255,9.0
+fortaleza,fortaleza,Fortaleza Seguros,2025,all_classes,17353800000.0,581145981.0,,,,,,,,0.03004205888243541,10.0
+tranquilidade_ao,tranquilidade_ao,Tranquilidade - Corporação Angolana de Seguros,2025,all_classes,12147660000.0,2672555564.0,,,,,,,,0.021029441217704788,11.0
+prudencial,prudencial,Prudencial Seguros,2025,all_classes,11569200000.0,60176563.0,,,,,,,,0.02002803925495694,12.0
+liberty_trevo,liberty_trevo,Liberty & Trevo (Angola),2025,all_classes,9255360000.0,212724381.0,,,,,,,,0.016022431403965552,13.0
+unisaude,unisaude,UniSaúde Seguros,2025,all_classes,7867056000.000001,858251607.0,,,,,,,,0.013619066693370721,14.0
+stas,stas,STAS Seguros,2025,all_classes,6941520000.0,-230186079.0,,,,,,,,0.012016823552974164,15.0
+giant_magic,giant_magic,Giant Magic Seguros,2025,all_classes,5784600000.0,161783686.0,,,,,,,,0.01001401962747847,16.0
+confianca,confianca,Confiança Seguros,2025,all_classes,4627680000.0,-168865677.0,,,,,,,,0.008011215701982776,17.0
+super_seguros,super_seguros,Super Seguros,2025,all_classes,2313840000.0,33854709.0,,,,,,,,0.004005607850991388,18.0
+prefira,prefira,Prefira Seguros,2025,all_classes,578460000.0,-1381997344.0,,,,,,,,0.001001401962747847,19.0
+global_seguros,global_seguros,Global Seguros,2025,all_classes,,0.0,,,,,,,,,
+harmonia,harmonia,Harmonia Seguros,2025,all_classes,,0.0,,,,,,,,,
+sol_seguros,sol_seguros,Sol Seguros,2025,all_classes,,0.0,,,,,,,,,
+alianca,alianca,Aliança Seguros,2025,nl_total,15987450000.0,,,,,,,,,,
+bic_seguros,bic_seguros,BIC Seguros,2025,nl_total,18758608000.0,,,,,,,,,,
+confianca,confianca,Confiança Seguros,2025,nl_total,4796235000.000001,,,,,,,,,,
+ensa,ensa,ENSA Seguros de Angola,2025,nl_total,154545350000.0,,,,,,,,,,
+fidelidade_angola,fidelidade_angola,Fidelidade Angola (formerly Universal Seguros),2025,nl_total,49028180000.0,,,,,,,,,,
+fortaleza,fortaleza,Fortaleza Seguros,2025,nl_total,18811899500.0,,,,,,,,,,
+giant_magic,giant_magic,Giant Magic Seguros,2025,nl_total,5329150000.0,,,,,,,,,,
+liberty_trevo,liberty_trevo,Liberty & Trevo (Angola),2025,nl_total,9059555000.0,,,,,,,,,,
+mundial,mundial,A MUSE - A Mundial Seguros,2025,nl_total,10658300000.0,,,,,,,,,,
+nossa,nossa,Nossa Seguros,2025,nl_total,95924700000.0,,,,,,,,,,
+prefira,prefira,Prefira Seguros,2025,nl_total,532915000.0,,,,,,,,,,
+protteja,protteja,Protteja Seguros,2025,nl_total,22915345000.0,,,,,,,,,,
+prudencial,prudencial,Prudencial Seguros,2025,nl_total,12203753500.0,,,,,,,,,,
+sanlam_angola,sanlam_angola,SanlamAllianz Angola (formerly Saham),2025,nl_total,49561095000.00001,,,,,,,,,,
+stas,stas,STAS Seguros,2025,nl_total,6927895000.000001,,,,,,,,,,
+super_seguros,super_seguros,Super Seguros,2025,nl_total,2131660000.0,,,,,,,,,,
+tranquilidade_ao,tranquilidade_ao,Tranquilidade - Corporação Angolana de Seguros,2025,nl_total,12043879000.0,,,,,,,,,,
+unisaude,unisaude,UniSaúde Seguros,2025,nl_total,7993725000.0,,,,,,,,,,
+viva,viva,Viva Seguros,2025,nl_total,37304050000.0,,,,,,,,,,
+nossa,nossa,Nossa Seguros,2025,total,20040240000.0,,,,,,,,,0.44221105527638194,1.0
+mundial,mundial,A MUSE - A Mundial Seguros,2025,total,14574720000.0,,,,,,,,,0.32160804020100503,2.0
+sanlam_angola,sanlam_angola,SanlamAllianz Angola (formerly Saham),2025,total,4554600000.0,,,,,,,,,0.10050251256281408,3.0
+fidelidade_angola,fidelidade_angola,Fidelidade Angola (formerly Universal Seguros),2025,total,3188220000.0000005,,,,,,,,,0.07035175879396986,4.0
+ensa,ensa,ENSA Seguros de Angola,2025,total,1366380000.0,,,,,,,,,0.03015075376884422,5.0
+bic_seguros,bic_seguros,BIC Seguros,2025,total,910920000.0,,,,,,,,,0.020100502512562814,6.0
+viva,viva,Viva Seguros,2025,total,455460000.0,,,,,,,,,0.010050251256281407,7.0
+fortaleza,fortaleza,Fortaleza Seguros,2025,total,136638000.0,,,,,,,,,0.003015075376884422,8.0
+alianca,alianca,Aliança Seguros,2025,total,45546000.0,,,,,,,,,0.0010050251256281408,9.0
+tranquilidade_ao,tranquilidade_ao,Tranquilidade - Corporação Angolana de Seguros,2025,total,45546000.0,,,,,,,,,0.0010050251256281408,9.0

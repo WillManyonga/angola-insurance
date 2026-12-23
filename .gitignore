@@ -3,3 +3,6 @@ __pycache__/
 .pytest_cache/
 .venv/
 ~$*.xlsx
+
+# Workbooks that are not published by the regulator (e.g. ASAN member statistics): never commit
+private/
