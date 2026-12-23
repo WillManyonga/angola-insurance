@@ -1,1 +1,17 @@
-
+company_id,stream_id,display_name,year,line,gross_premium,net_premium,claims,benefits,risk_loss_ratio,claims_ratio,loss_ratio_basis,benefits_ratio,market_share,rank
+nossa,nossa,Nossa Seguros,2023,all_classes,8437.0,,,,,,,,0.3162222738619072,1.0
+mundial,mundial,A MUSE - A Mundial Seguros,2023,all_classes,5640.4,,,,,,,,0.21140454112726104,2.0
+ensa,ensa,ENSA Seguros de Angola,2023,all_classes,5309.8,,,,,,,,0.1990135154381836,3.0
+alianca,alianca,Aliança Seguros,2023,all_classes,1669.1,,,,,,,,0.06255856315075374,4.0
+sol_seguros,sol_seguros,Sol Seguros,2023,all_classes,1612.8,,,,,,,,0.0604484157027953,5.0
+bic_seguros,bic_seguros,BIC Seguros,2023,all_classes,1586.7,,,,,,,,0.05947017683260498,6.0
+tranquilidade_ao,tranquilidade_ao,Tranquilidade - Corporação Angolana de Seguros,2023,all_classes,1270.2,,,,,,,,0.04760762501592919,7.0
+fidelidade_angola,fidelidade_angola,Fidelidade Angola (formerly Universal Seguros),2023,all_classes,590.9,,,,,,,,0.022147178099443044,8.0
+protteja,protteja,Protteja Seguros,2023,all_classes,344.7,,,,,,,,0.01291949956147913,9.0
+stas,stas,STAS Seguros,2023,all_classes,125.6,,,,,,,,0.004707540310187927,10.0
+fortaleza,fortaleza,Fortaleza Seguros,2023,all_classes,71.3,,,,,,,,0.0026723536951942612,11.0
+prudencial,prudencial,Prudencial Seguros,2023,all_classes,22.1,,,,,,,,0.000828317204260774,12.0
+confianca,confianca,Confiança Seguros,2023,all_classes,-100.5,,,,,,,,,
+giant_magic,giant_magic,Giant Magic Seguros,2023,all_classes,-165.8,,,,,,,,,
+global_seguros,global_seguros,Global Seguros,2023,all_classes,-1526.4,,,,,,,,,
+sanlam_angola,sanlam_angola,SanlamAllianz Angola (Sanlam Angola Seguros from April 2021; formerly Saham Angola Seguros),2023,all_classes,-3584.4,,,,,,,,,

@@ -1,1 +1,6 @@
-raw_name
+raw_name,company_id,first_year,last_year,values
+ROYAL,,2023,2023,2
+SUPER,,2023,2023,2
+TREVO,,2023,2023,2
+UNISAÚDE,,2023,2023,2
+VIVA,,2023,2023,2

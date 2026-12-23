@@ -1,4 +1,388 @@
 source_file,year,quarter,where,title,table_key,layout,rows_read
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p3.t1,,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p4.t1,,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p5.t1,ÍNDICE DE TABELAS,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p6.t1,,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p7.t1,ÍNDICE DE GRÁFICOS,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p8.t1,,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p11.t1,,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p12.t1,,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p17.t1,EVOLUÇÃO DO PRODUTO INTERNO BRUTO 2019 - 2027,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p19.t1,TAXA DE INFLAÇÃO NO FINAL DO PERÍODO,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p23.t1,,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p27.t1,"CRESCIMENTO REAL DOS PRÉMIOS, NÃO VIDA, VIDA, 2023-2027",,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p29.t1,CRESCIMENTO DOS PBE EM 2025 E TCAC* 2015-2025 POR REGIÃO (EM %),,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p30.t2,2025 2024,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p33.t1,,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p38.t1,AUTOMÓVEL VS ACIDENTES,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p38.t2,EVOLUÇÃO DO PESO DO RAMO VIDA NOS ÚLTIMOS CINCO ANOS,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p40.t1,CURVA DE LORENZ - MERCADO,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p40.t2,CURVAS DE LOREZ - VIDA,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p41.t1,CURVAS DE LOREZ - NÃO VIDA,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p41.t2,"Seguem-se a Nossa Seguros, Fidelidade Angola, Sanlam-Allianz Seguros e Viva, com quotas de mercado de aproximadamente 20%,",ao_market_share,not_understood,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p46.t1,PBE VS INDEMNIZAÇÕES,ao_claims,market_lines_by_year,3
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p46.t2,EVOLUÇÃO DA TAXA DE SINISTRALIDADE,ao_loss_ratio,market_lines_by_year,3
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p48.t1,Estrutura Patrimonial,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p49.t3,Tabela 12 - Estrutura da Carteira de Investimento,skip,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p50.t1,EVOLUÇÃO DA MARGEM DE SOLVÊNCIA,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p51.t1,MARGEM DE SOLVÊNCIA - NÚMERO DE ENTIDADES POR INTERVALOS DE SOLVÊNCIA,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p58.t2,DESIGNAÇÃO TOTAIS ACTIVO LÍQUIDO 2025,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p59.t2,DESIGNAÇÃO TOTAIS 2025,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p62.t1,Global do Mercado,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p64.t2,Tabela 19 - Prémio de Resseguro Cedido,skip,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p66.t2,INDEMNIZAÇÃO POR RAMOS,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p71.t1,,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p77.t2,VALOR DOS FUNDOS DE PENSÕES ABERTOS,skip,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p78.t1,VALOR DOS FUNDOS DE PENSÕES FECHADOS,skip,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p78.t2,VALOR TOTAL DOS FUNDOS DE PENSÕES,skip,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p79.t2,Tabela 31 - Valor dos Fundos por Entidade Gestora,skip,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p81.t1,VALOR DOS FUNDOS POR SECTOR INSTITUCIONAL,skip,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p82.t1,CONTRIBUIÇÕES PARA FUNDOS ABERTOS E FECHADOS,skip,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p84.t2,BENEFÍCIOS PAGOS PELOS FUNDOS DE PENSÕES ABERTOS,skip,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p85.t1,BENEFÍCIOS PAGOS PELOS FUNDOS DE PENSÕES FECHADOS,skip,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p85.t2,BENEFÍCIOS PAGOS PELOS FUNDOS DE PENSÕES,skip,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p86.t2,VALOR DOS ACTIVOS DOS FUNDOS DE PENSÕES ABERTOS,skip,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p87.t1,VALOR DOS ACTIVOS DOS FUNDOS DE PENSÕES FECHADOS,skip,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p87.t2,VALOR TOTAL DOS ACTIVOS DOS FUNDOS DE PENSÕES,skip,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p97.t2,DESIGNAÇÃO TOTAL 2023 TOTAL 2024 TOTAL 2025,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p98.t2,DESIGNAÇÃO TOTAL 2023 TOTAL 2024 TOTAL 2025,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p99.t1,DESIGNAÇÃO TOTAL 2023 TOTAL 2024 TOTAL 2025,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p103.t1,DESIGNAÇÃO TOTAL 2024 TOTAL 2025 VARIAÇÂO,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p104.t1,DESIGNAÇÃO TOTAL 2024 TOTAL 2025 VARIAÇÂO,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p105.t1,DESIGNAÇÃO TOTAL 2024 TOTAL 2025 VARIAÇÂO,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p106.t1,,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p107.t1,,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p108.t1,VARIAÇÃO NO NÚMERO DE MEDIADORES SINGULARES,skip,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p109.t2,REPRESENTATIVIDADE DO GÉNERO,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p112.t1,de seguros.,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p114.t1,Principais destaques,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p116.t1,Nº NORMA REGULAMENTAR DATA SUMÁRIO,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p118.t1,,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p122.t2,qualidade de serviço e gestão eficiente de sinistros.,,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p133.t1,RECLAMAÇÕES POR TIPO DE FUNDOS E POR ENTIDADE E SGFP 2025,skip,,0
+data/raw/annual_report/2025/AGO_2025_annual_report.pdf,2025,,p145.t1,,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p2.t1,,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p4.t1,ÍNDICE,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p5.t1,,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p6.t1,ÍNDICE DE TABELAS,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p7.t1,,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p8.t1,,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p9.t1,,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p10.t1,,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p11.t1,Estrutura e Valor dos Fundos: Mediação de Seguros,skip,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p13.t1,,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p15.t1,Variação do PIB Real,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p17.t1,Taxa de Inflação no Final do Período,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p24.t1,"aos níveis recentes, reflectindo uma moderação no endurecimento das taxas de prémios à medida que as pressões inflacionistas",,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p25.t1,Quota Mundial de Seguros,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p30.t2,"Nos ramos Não Vida o crescimento foi de 35%, atingindo mais de 447 mil milhões de kwanzas em 2024. Os ramos com maior",,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p31.t1,Peso do Ramo Vida,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p32.t1,ramos Não Vida5.,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p33.t1,Curvas de Lorenz - Vida,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p33.t2,Curvas de Lorenz - Não Vida,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p34.t1,Variação da Produção de Seguros,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p38.t1,PBE vs Indemnizações,ao_claims,market_lines_by_year,2
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p38.t2,Evolução da Taxa de Sinistralidade,ao_loss_ratio,market_lines_by_year,2
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p40.t1,vida.,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p42.t1,,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p42.t2,Gráfico 16 - Indemnizações de Resseguro Cedido,skip,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p47.t2,ESTRUTURA PATRIMONIAL 2023 2024 (KZ) 2024 (USD) VAR. (%),,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p48.t5,Tabela 18.1 - Investimento Afectos e Livres,skip,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p49.t1,Variação da Margem de Solvência,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p50.t1,Evolução da Solvência,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p51.t1,Margem de Solvência - Número de Entidades por Intervalos de Solvência,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p55.t2,DESIGNAÇÃO TOTAIS ACTIVO LÍQUIDO 2024,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p56.t2,DESIGNAÇÃO TOTAIS 2024,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p64.t2,Valor dos Fundos de Pensões Abertos,skip,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p65.t1,Valor dos Fundos de Pensões Fechados,skip,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p65.t2,Valor Total dos Fundos de Pensões,skip,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p66.t2,Tabela 27 - Valor dos Fundos por Entidade Gestora,skip,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p68.t2,Valor Total dos Fundos de Pensões,skip,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p71.t1,Benefícios Pagos Pelos Fundos de Pensões Abertos,skip,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p71.t2,Benefícios Pagos Pelos Fundos de Pensões Fechados,skip,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p72.t1,Benefícios Pagos Pelos Fundos de Pensões,skip,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p73.t1,Valor dos Activos dos Fundos de Pensões Abertos,skip,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p73.t2,Valor dos Activos dos Fundos de Pensões Fechados,skip,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p74.t1,Valor Total dos Activos dos Fundos de Pensões,skip,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p80.t2,Comissões,skip,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p84.t2,DESIGNAÇÃO TOTAL 2022 TOTAL 2023 TOTAL 2024,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p85.t2,DESIGNAÇÃO TOTAL 2022 TOTAL 2023 TOTAL 2024,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p86.t2,DESIGNAÇÃO TOTAL 2022 TOTAL 2023 TOTAL 2024,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p88.t1,capital de longo prazo é um ingrediente essencial e escasso para o desenvolvimento económico sustentável de qualquer país.,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p93.t1,DESIGNAÇÃO TOTAL 2023 TOTAL 2022 VARIAÇÃO,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p94.t1,DESIGNAÇÃO TOTAL 2023 TOTAL 2024 VARIAÇÃO,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p95.t1,DESIGNAÇÃO TOTAL 2022 TOTAL 2023 TOTAL 2024,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p97.t1,5.1. CARACTERIZAÇÃO DOS MEDIADORES POR GÉNERO,skip,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p98.t2,Representatividade do Género,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p104.t2,INSTITUIÇÃO ACÇÕES REALIZADAS,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p105.t1,www.arseg.ao,,,0
+data/raw/annual_report/2024/AGO_2024_annual_report.pdf,2024,,p106.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p1.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p2.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p3.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p5.t1,Índice,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p6.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p7.t1,Índice de Tabelas,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p8.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p9.t1,Índice de Gráficos,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p10.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p11.t1,Índice de Figuras,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p12.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p13.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p14.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p15.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p16.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p17.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p20.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p21.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p22.t1,Fonte: FMI,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p23.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p24.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p25.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p26.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p27.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p28.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p31.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p32.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p33.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p34.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p35.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p36.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p37.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p38.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p39.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p40.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p41.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p42.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p43.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p44.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p45.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p46.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p47.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p48.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p49.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p50.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p51.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p52.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p53.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p54.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p55.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p56.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p57.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p58.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p59.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p60.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p61.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p62.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p63.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p64.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p65.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p66.t1,Ranking por Resultado Líquido do Exercício,ao_premium_by_insurer,companies_in_rows,23
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p67.t1,Balanço Agregado Activo,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p68.t1,Balanço Agregado Passivo,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p69.t1,Demonstrações Financeiras - Ganhos e Perdas,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p70.t1,"(Os dados abaixo, não contam com os valores da Fortaleza Seguros)",,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p71.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p72.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p75.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p76.t1,Estrutura Analítica do Mercado de Fundos de Pensões,skip,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p77.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p78.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p79.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p80.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p81.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p82.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p83.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p84.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p85.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p86.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p87.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p88.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p89.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p90.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p91.t1,Unidades: mAOA,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p92.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p93.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p94.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p95.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p96.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p97.t1,Estrutura das Comissões,skip,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p98.t1,Balanço Activo (valores em milhões),,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p99.t1,Balanço Passivo (valores em milhões),,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p100.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p101.t1,Acréscimos ( C ),,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p104.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p105.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p106.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p107.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p108.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p109.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p110.t1,Taxas de Comissionamento,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p113.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p114.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p115.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p116.t1,www.arseg.ao,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p117.t1,,,,0
+data/raw/annual_report/2023/AGO_2023_annual_report.pdf,2023,,p118.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p1.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p2.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p3.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p4.t1,EXECUTIVE SUMMARY 15,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p5.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p6.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p7.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p8.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p9.t1,"Relatório do Mercado de Seguros, Fundos de Pensões e Mediação de Seguros 2021",skip,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p10.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p11.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p12.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p13.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p14.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p15.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p16.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p18.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p19.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p20.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p26.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p28.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p29.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p30.t1,2.2. Situação Económica,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p31.t1,140 000 000,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p32.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p33.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p34.t1,Gráfi co 18-Evolução das Indemnizações dos ramos com maior expressão,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p35.t1,Gráfico 19-Evolução da Sinistralidade (%),ao_loss_ratio,market_lines_by_year,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p36.t1,"35,00%",,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p37.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p38.t1,"120,00%",,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p39.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p40.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p41.t1,"60,00%",,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p42.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p43.t1,2.13. Provisões Técnicas de Seguro Directo,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p44.t1,Margem de Solvência,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p44.t2,Provisões Técnicas de SD/Prémios de SD,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p44.t3,Densidade dos Seguros (Prémios/População),,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p44.t4,Taxa de Penetração,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p45.t1,Gráfico 25 - Ranking por Prémios de SD e seus Adicionais (%),,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p46.t1,Gráfico 2 6 -Ranking por Indemnizações (% ),,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p46.t2,30%,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p47.t1,45%,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p47.t2,"45,00%",,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p48.t1,60%,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p50.t2,Tabela 17 - Balanço Agregado Passivo,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p51.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p52.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p54.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p55.t1,"Relatório do Mercado de Seguros, Fundos de Pensões e Mediação de Seguros 2021",skip,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p56.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p57.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p59.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p60.t1,"68 661 805,38",,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p61.t1,600 000 000,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p62.t1,"Relatório do Mercado de Seguros, Fundos de Pensões e Mediação de Seguros 2021",skip,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p63.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p64.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p65.t1,Tabela 31 – Rendimento das Aplicações Financeiras,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p67.t4,"20 SONILS Contribuição Definida Petroquímico 1 576,35 370,39 3 233,15",,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p67.t5,"25 VIDA TRANQUILA Genérico 510,09 717,57 706,34",,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p68.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p69.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p70.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p71.t1,Outros Decréscimos,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p74.t1,1 000,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p75.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p76.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p77.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p78.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p79.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p80.t1,Gráfic o 41-Prémios Brutos Emitidos por meio da Mediação,skip,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p81.t1,,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p82.t1,9 000,,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p83.t1,Gráfico 43 - Prémios de Resseguro Cedido por meio da Mediação,skip,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p84.t1,"700 000,00",,,0
+data/raw/annual_report/2021/AGO_2021_annual_report.pdf,2021,,p85.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p1.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p2.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p3.t1,"Relatório do Mercado de Seguros, Fundos de Pensões e Mediação de Seguros 2020",skip,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p4.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p5.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p6.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p7.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p9.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p10.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p11.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p12.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p13.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p14.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p15.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p16.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p17.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p19.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p20.t1,"Relatório do Mercado de Seguros, Fundos de Pensões e Mediação de Seguros 2020",skip,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p20.t2,htroN,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p21.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p22.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p23.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p24.t1,Quadro 1 - Seguradoras por Origem de Capital,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p25.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p26.t1,Quadro 3 – Prémios e seus adicionais,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p27.t1,"Relatório do Mercado de Seguros, Fundos de Pensões e Mediação de Seguros 2020",skip,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p28.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p29.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p30.t1,"70 000 000,00",,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p31.t1,Quadro 5 – Sinistralidade,ao_loss_ratio,market_lines_by_year,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p32.t1,Quadro 6 – Comissões SD,skip,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p33.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p34.t1,Quadro 7 – Prémios de Resseguro cedido,skip,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p35.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p36.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p37.t1,"60,00%",,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p39.t1,Taxa Média da Margem de Solvência,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p39.t2,"900,00%",,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p40.t1,Provisões Técnicas de SD/Prémios de SD,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p40.t2,Densidade dos Seguros (Prémios/População),,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p40.t3,Resultado Técnico de Seguro Directo,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p40.t4,Taxa de Penetração,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p41.t1,Quadro 15 – Quota de Mercado (Prémios e seus Adicionais),,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p42.t1,"Relatório do Mercado de Seguros, Fundos de Pensões e Mediação de Seguros 2020",skip,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p42.t2,Gráfico 16 Ranking por Indemnizações,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p43.t1,"250 000,00",,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p43.t2,"120 000,00",,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p43.t3,"120 000,00",,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p44.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p45.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p46.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p47.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p48.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p49.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p50.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p52.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p53.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p54.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p55.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p56.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p57.t1,"Relatório do Mercado de Seguros, Fundos de Pensões e Mediação de Seguros 2020",skip,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p58.t1,120 000 000 000,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p59.t1,600 000 000,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p60.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p61.t1,Gráfico 25 Carteira de Investimentos dos Fundos,skip,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p62.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p63.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p64.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p65.t1,Quadro 33 – Evolução do Número de Participantes,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p66.t1,"Relatório do Mercado de Seguros, Fundos de Pensões e Mediação de Seguros 2020",skip,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p68.t1,Corretores de Seguro Directo e Resseguro 17 2% 17 2% 17 1%,skip,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p69.t1,Quadro 36 - Caracterização por Género,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p70.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p71.t1,"Relatório do Mercado de Seguros, Fundos de Pensões e Mediação de Seguros 2020",skip,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p72.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p73.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p74.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p75.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p76.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p77.t1,,,,0
+data/raw/annual_report/2020/AGO_2020_annual_report.pdf,2020,,p78.t1,,,,0
 data/raw/annual_report/2022/AGO_2022_annual_report.pdf,2022,,p1.t1,,,,0
 data/raw/annual_report/2022/AGO_2022_annual_report.pdf,2022,,p2.t1,,,,0
 data/raw/annual_report/2022/AGO_2022_annual_report.pdf,2022,,p3.t1,,,,0
