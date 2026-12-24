@@ -1,0 +1,359 @@
+country,year,segment,row_type,name,basis,currency,local_m,usd_m,lcu_per_usd,market_share
+Angola,2017,Non-life,class,Personal accident and health,gross_premium,AOA,64849.4672,390.8572,165.916,
+Angola,2017,Non-life,class,Motor,gross_premium,AOA,22058.292,132.9486,165.916,
+Angola,2017,Non-life,class,Oil and gas,gross_premium,AOA,14431.1016,86.9784,165.916,
+Angola,2017,Non-life,class,Other damage to property,gross_premium,AOA,8113.5917,48.9018,165.916,
+Angola,2017,Non-life,class,Fire and property,gross_premium,AOA,5513.7468,33.2322,165.916,
+Angola,2017,Non-life,class,Other non-life,gross_premium,AOA,3147.5749,18.9709,165.916,
+Angola,2017,Non-life,class,Marine and aviation,gross_premium,AOA,2116.5774,12.7569,165.916,
+Angola,2017,Non-life,class,Liability,gross_premium,AOA,1692.6822,10.202,165.916,
+Angola,2017,Non-life,total,Total,gross_premium,AOA,121923.0338,734.848,165.916,
+Angola,2017,Life,total,Total,gross_premium,AOA,1897.9012,11.4389,165.916,
+Angola,2017,All classes,total,Total,gross_premium,AOA,123820.935,746.2869,165.916,
+Angola,2017,All classes,insurer,ENSA Seguros de Angola,gross_premium,AOA,44228.838,266.5737,165.916,0.3572
+Angola,2017,All classes,insurer,SanlamAllianz Angola (formerly Saham),gross_premium,AOA,18028.3281,108.6594,165.916,0.1456
+Angola,2017,All classes,insurer,Fidelidade Angola (formerly Universal Seguros),gross_premium,AOA,13248.84,79.8527,165.916,0.107
+Angola,2017,All classes,insurer,Nossa Seguros,gross_premium,AOA,9719.9434,58.5835,165.916,0.0785
+Angola,2017,All classes,insurer,Global Seguros,gross_premium,AOA,8816.0506,53.1356,165.916,0.0712
+Angola,2017,All classes,insurer,Super Seguros,gross_premium,AOA,6834.9156,41.195,165.916,0.0552
+Angola,2017,All classes,insurer,Bonws Seguros,gross_premium,AOA,4197.5297,25.2991,165.916,0.0339
+Angola,2017,All classes,insurer,Tranquilidade - Corporação Angolana de Seguros,gross_premium,AOA,3454.6041,20.8214,165.916,0.0279
+Angola,2017,All classes,insurer,A MUSE - A Mundial Seguros,gross_premium,AOA,2946.9383,17.7616,165.916,0.0238
+Angola,2017,All classes,insurer,BIC Seguros,gross_premium,AOA,2934.5562,17.687,165.916,0.0237
+Angola,2017,All classes,insurer,Fortaleza Seguros,gross_premium,AOA,2686.9143,16.1944,165.916,0.0217
+Angola,2017,All classes,insurer,Prudencial Seguros,gross_premium,AOA,2575.4754,15.5228,165.916,0.0208
+Angola,2017,All classes,insurer,Liberty & Trevo (Angola),gross_premium,AOA,1324.884,7.9853,165.916,0.0107
+Angola,2017,All classes,insurer,Protteja Seguros,gross_premium,AOA,1238.2094,7.4629,165.916,0.01
+Angola,2017,All classes,insurer,Confiança Seguros,gross_premium,AOA,1213.4452,7.3136,165.916,0.0098
+Angola,2017,All classes,insurer,Providência Royal Seguros,gross_premium,AOA,260.024,1.5672,165.916,0.0021
+Angola,2017,All classes,insurer,Aliança Seguros,gross_premium,AOA,123.8209,0.7463,165.916,0.001
+Angola,2018,Non-life,class,Personal accident and health,gross_premium,AOA,75262.0243,297.6481,252.8557,
+Angola,2018,Non-life,class,Motor,gross_premium,AOA,23156.7306,91.5808,252.8557,
+Angola,2018,Non-life,class,Oil and gas,gross_premium,AOA,14097.3503,55.7526,252.8557,
+Angola,2018,Non-life,class,Fire and property,gross_premium,AOA,8035.7413,31.7799,252.8557,
+Angola,2018,Non-life,class,Other damage to property,gross_premium,AOA,6870.6613,27.1723,252.8557,
+Angola,2018,Non-life,class,Marine and aviation,gross_premium,AOA,4193.453,16.5844,252.8557,
+Angola,2018,Non-life,class,Liability,gross_premium,AOA,2736.8207,10.8236,252.8557,
+Angola,2018,Non-life,class,Other non-life,gross_premium,AOA,2253.7377,8.9131,252.8557,
+Angola,2018,Non-life,total,Total,gross_premium,AOA,136606.5192,540.2549,252.8557,
+Angola,2018,Life,total,Total,gross_premium,AOA,3120.2764,12.3401,252.8557,
+Angola,2018,All classes,total,Total,gross_premium,AOA,139726.7956,552.595,252.8557,
+Angola,2018,All classes,insurer,ENSA Seguros de Angola,gross_premium,AOA,47702.728,188.6559,252.8557,0.3414
+Angola,2018,All classes,insurer,SanlamAllianz Angola (formerly Saham),gross_premium,AOA,21587.7899,85.3759,252.8557,0.1545
+Angola,2018,All classes,insurer,Fidelidade Angola (formerly Universal Seguros),gross_premium,AOA,14308.0239,56.5857,252.8557,0.1024
+Angola,2018,All classes,insurer,Nossa Seguros,gross_premium,AOA,11862.8049,46.9153,252.8557,0.0849
+Angola,2018,All classes,insurer,Global Seguros,gross_premium,AOA,9389.6407,37.1344,252.8557,0.0672
+Angola,2018,All classes,insurer,BIC Seguros,gross_premium,AOA,5742.7713,22.7117,252.8557,0.0411
+Angola,2018,All classes,insurer,Prudencial Seguros,gross_premium,AOA,5183.8641,20.5013,252.8557,0.0371
+Angola,2018,All classes,insurer,Tranquilidade - Corporação Angolana de Seguros,gross_premium,AOA,4778.6564,18.8987,252.8557,0.0342
+Angola,2018,All classes,insurer,Bonws Seguros,gross_premium,AOA,4764.6837,18.8435,252.8557,0.0341
+Angola,2018,All classes,insurer,Fortaleza Seguros,gross_premium,AOA,3535.0879,13.9807,252.8557,0.0253
+Angola,2018,All classes,insurer,A MUSE - A Mundial Seguros,gross_premium,AOA,2668.7818,10.5546,252.8557,0.0191
+Angola,2018,All classes,insurer,Protteja Seguros,gross_premium,AOA,2095.9019,8.2889,252.8557,0.015
+Angola,2018,All classes,insurer,Providência Royal Seguros,gross_premium,AOA,1676.7215,6.6311,252.8557,0.012
+Angola,2018,All classes,insurer,Confiança Seguros,gross_premium,AOA,1341.3772,5.3049,252.8557,0.0096
+Angola,2018,All classes,insurer,STAS Seguros,gross_premium,AOA,1271.5138,5.0286,252.8557,0.0091
+Angola,2018,All classes,insurer,Liberty & Trevo (Angola),gross_premium,AOA,894.2515,3.5366,252.8557,0.0064
+Angola,2018,All classes,insurer,Aliança Seguros,gross_premium,AOA,530.9618,2.0999,252.8557,0.0038
+Angola,2018,All classes,insurer,Sol Seguros,gross_premium,AOA,195.6175,0.7736,252.8557,0.0014
+Angola,2018,All classes,insurer,Super Seguros,gross_premium,AOA,139.7268,0.5526,252.8557,0.001
+Angola,2018,All classes,insurer,Garantia Seguros,gross_premium,AOA,69.8634,0.2763,252.8557,0.0005
+Angola,2018,All classes,insurer,Giant Magic Seguros,gross_premium,AOA,13.9727,0.0553,252.8557,0.0001
+Angola,2019,Non-life,class,Personal accident and health,gross_premium,AOA,101527.6901,278.2909,364.8258,
+Angola,2019,Non-life,class,Motor,gross_premium,AOA,22708.4234,62.2446,364.8258,
+Angola,2019,Non-life,class,Oil and gas,gross_premium,AOA,17384.5766,47.6517,364.8258,
+Angola,2019,Non-life,class,Other damage to property,gross_premium,AOA,13478.5549,36.9452,364.8258,
+Angola,2019,Non-life,class,Fire and property,gross_premium,AOA,9960.5453,27.3022,364.8258,
+Angola,2019,Non-life,class,Marine and aviation,gross_premium,AOA,6996.0533,19.1764,364.8258,
+Angola,2019,Non-life,class,Liability,gross_premium,AOA,3152.5811,8.6413,364.8258,
+Angola,2019,Non-life,class,Other non-life,gross_premium,AOA,2784.3265,7.6319,364.8258,
+Angola,2019,Non-life,total,Total,gross_premium,AOA,177992.7513,487.8842,364.8258,
+Angola,2019,Life,total,Total,gross_premium,AOA,4506.0986,12.3514,364.8258,
+Angola,2019,All classes,total,Total,gross_premium,AOA,182498.8498,500.2356,364.8258,
+Angola,2019,All classes,insurer,ENSA Seguros de Angola,gross_premium,AOA,63801.5979,174.8824,364.8258,0.3496
+Angola,2019,All classes,insurer,SanlamAllianz Angola (formerly Saham),gross_premium,AOA,24892.8431,68.2321,364.8258,0.1364
+Angola,2019,All classes,insurer,Fidelidade Angola (formerly Universal Seguros),gross_premium,AOA,22337.8592,61.2288,364.8258,0.1224
+Angola,2019,All classes,insurer,Nossa Seguros,gross_premium,AOA,19107.6296,52.3747,364.8258,0.1047
+Angola,2019,All classes,insurer,Global Seguros,gross_premium,AOA,9216.1919,25.2619,364.8258,0.0505
+Angola,2019,All classes,insurer,BIC Seguros,gross_premium,AOA,7336.4538,20.1095,364.8258,0.0402
+Angola,2019,All classes,insurer,Tranquilidade - Corporação Angolana de Seguros,gross_premium,AOA,6040.7119,16.5578,364.8258,0.0331
+Angola,2019,All classes,insurer,Prudencial Seguros,gross_premium,AOA,5566.2149,15.2572,364.8258,0.0305
+Angola,2019,All classes,insurer,Fortaleza Seguros,gross_premium,AOA,4598.971,12.6059,364.8258,0.0252
+Angola,2019,All classes,insurer,A MUSE - A Mundial Seguros,gross_premium,AOA,3668.2269,10.0547,364.8258,0.0201
+Angola,2019,All classes,insurer,Bonws Seguros,gross_premium,AOA,3211.9798,8.8041,364.8258,0.0176
+Angola,2019,All classes,insurer,STAS Seguros,gross_premium,AOA,2883.4818,7.9037,364.8258,0.0158
+Angola,2019,All classes,insurer,Protteja Seguros,gross_premium,AOA,2390.7349,6.5531,364.8258,0.0131
+Angola,2019,All classes,insurer,Aliança Seguros,gross_premium,AOA,1989.2375,5.4526,364.8258,0.0109
+Angola,2019,All classes,insurer,Liberty & Trevo (Angola),gross_premium,AOA,1751.989,4.8023,364.8258,0.0096
+Angola,2019,All classes,insurer,Sol Seguros,gross_premium,AOA,1551.2402,4.252,364.8258,0.0085
+Angola,2019,All classes,insurer,Providência Royal Seguros,gross_premium,AOA,693.4956,1.9009,364.8258,0.0038
+Angola,2019,All classes,insurer,Confiança Seguros,gross_premium,AOA,364.9977,1.0005,364.8258,0.002
+Angola,2019,All classes,insurer,Giant Magic Seguros,gross_premium,AOA,328.4979,0.9004,364.8258,0.0018
+Angola,2019,All classes,insurer,Triunfal Seguros,gross_premium,AOA,273.7483,0.7504,364.8258,0.0015
+Angola,2019,All classes,insurer,Master Seguros,gross_premium,AOA,255.4984,0.7003,364.8258,0.0014
+Angola,2019,All classes,insurer,Super Seguros,gross_premium,AOA,109.4993,0.3001,364.8258,0.0006
+Angola,2019,All classes,insurer,Garantia Seguros,gross_premium,AOA,72.9995,0.2001,364.8258,0.0004
+Angola,2019,All classes,insurer,Internacional Seguros,gross_premium,AOA,54.7497,0.1501,364.8258,0.0003
+Angola,2020,Non-life,class,Personal accident and health,gross_premium,AOA,115739.162,200.1511,578.2588,
+Angola,2020,Non-life,class,Oil and gas,gross_premium,AOA,42120.418,72.8401,578.2588,
+Angola,2020,Non-life,class,Motor,gross_premium,AOA,19584.135,33.8674,578.2588,
+Angola,2020,Non-life,class,Other damage to property,gross_premium,AOA,15442.709,26.7055,578.2588,
+Angola,2020,Non-life,class,Fire and property,gross_premium,AOA,12135.767,20.9867,578.2588,
+Angola,2020,Non-life,class,Marine and aviation,gross_premium,AOA,6651.829,11.5032,578.2588,
+Angola,2020,Non-life,class,Liability,gross_premium,AOA,4177.557,7.2244,578.2588,
+Angola,2020,Non-life,class,Other non-life,gross_premium,AOA,2755.629,4.7654,578.2588,
+Angola,2020,Non-life,total,Total,gross_premium,AOA,218607.206,378.0439,578.2588,
+Angola,2020,Life,total,Total,gross_premium,AOA,5154.839,8.9144,578.2588,
+Angola,2020,All classes,total,Total,gross_premium,AOA,223762.045,386.9583,578.2588,
+Angola,2020,All classes,insurer,ENSA Seguros de Angola,gross_premium,AOA,84604.4292,146.3089,578.2588,0.3781
+Angola,2020,All classes,insurer,SanlamAllianz Angola (formerly Saham),gross_premium,AOA,30789.6574,53.2455,578.2588,0.1376
+Angola,2020,All classes,insurer,Fidelidade Angola (formerly Universal Seguros),gross_premium,AOA,29089.0658,50.3046,578.2588,0.13
+Angola,2020,All classes,insurer,Nossa Seguros,gross_premium,AOA,25262.7349,43.6876,578.2588,0.1129
+Angola,2020,All classes,insurer,BIC Seguros,gross_premium,AOA,10293.0541,17.8001,578.2588,0.046
+Angola,2020,All classes,insurer,Global Seguros,gross_premium,AOA,7876.424,13.6209,578.2588,0.0352
+Angola,2020,All classes,insurer,Aliança Seguros,gross_premium,AOA,7160.3854,12.3827,578.2588,0.032
+Angola,2020,All classes,insurer,Prudencial Seguros,gross_premium,AOA,5840.1894,10.0996,578.2588,0.0261
+Angola,2020,All classes,insurer,Fortaleza Seguros,gross_premium,AOA,5549.2987,9.5966,578.2588,0.0248
+Angola,2020,All classes,insurer,A MUSE - A Mundial Seguros,gross_premium,AOA,4385.7361,7.5844,578.2588,0.0196
+Angola,2020,All classes,insurer,STAS Seguros,gross_premium,AOA,4363.3599,7.5457,578.2588,0.0195
+Angola,2020,All classes,insurer,Protteja Seguros,gross_premium,AOA,3647.3213,6.3074,578.2588,0.0163
+Angola,2020,All classes,insurer,Liberty & Trevo (Angola),gross_premium,AOA,2371.8777,4.1018,578.2588,0.0106
+Angola,2020,All classes,insurer,Confiança Seguros,gross_premium,AOA,738.4147,1.277,578.2588,0.0033
+Angola,2020,All classes,insurer,Providência Royal Seguros,gross_premium,AOA,693.6623,1.1996,578.2588,0.0031
+Angola,2020,All classes,insurer,Bonws Seguros,gross_premium,AOA,648.9099,1.1222,578.2588,0.0029
+Angola,2020,All classes,insurer,Triunfal Seguros,gross_premium,AOA,335.6431,0.5804,578.2588,0.0015
+Angola,2020,All classes,insurer,Internacional Seguros,gross_premium,AOA,89.5048,0.1548,578.2588,0.0004
+Angola,2020,All classes,insurer,Giant Magic Seguros,gross_premium,AOA,44.7524,0.0774,578.2588,0.0002
+Angola,2021,Non-life,class,Personal accident and health,gross_premium,AOA,135257.046,214.2034,631.442,
+Angola,2021,Non-life,class,Health (general and health insurers),gross_premium,AOA,93801.5846,148.5514,631.442,
+Angola,2021,Non-life,class,Oil and gas,gross_premium,AOA,60145.245,95.2506,631.442,
+Angola,2021,Non-life,class,Personal accident and workers' compensation,gross_premium,AOA,25213.6262,39.9302,631.442,
+Angola,2021,Non-life,class,Motor,gross_premium,AOA,25186.803,39.8878,631.442,
+Angola,2021,Non-life,class,Fire and property,gross_premium,AOA,17353.401,27.4822,631.442,
+Angola,2021,Non-life,class,Other damage to property,gross_premium,AOA,16385.495,25.9493,631.442,
+Angola,2021,Non-life,class,Marine and aviation,gross_premium,AOA,7845.473,12.4247,631.442,
+Angola,2021,Non-life,class,Liability,gross_premium,AOA,4620.132,7.3168,631.442,
+Angola,2021,Non-life,class,Other non-life,gross_premium,AOA,3163.676,5.0102,631.442,
+Angola,2021,Non-life,class,Travel,gross_premium,AOA,482.5972,0.7643,631.442,
+Angola,2021,Non-life,class,Difference from the printed total,gross_premium,AOA,-119497.807,-189.2459,631.442,
+Angola,2021,Non-life,total,Total,gross_premium,AOA,269957.272,427.525,631.442,
+Angola,2021,Non-life,insurer,ENSA Seguros de Angola,gross_premium,AOA,96534.9378,152.8801,631.442,0.357593
+Angola,2021,Non-life,insurer,SanlamAllianz Angola (formerly Saham),gross_premium,AOA,34233.3187,54.2145,631.442,0.12681
+Angola,2021,Non-life,insurer,Nossa Seguros,gross_premium,AOA,34098.4012,54.0008,631.442,0.12631
+Angola,2021,Non-life,insurer,Fidelidade Angola (formerly Universal Seguros),gross_premium,AOA,30007.4869,47.5222,631.442,0.111156
+Angola,2021,Non-life,insurer,BIC Seguros,gross_premium,AOA,12193.0,19.3098,631.442,0.045166
+Angola,2021,Non-life,insurer,Protteja Seguros,gross_premium,AOA,9039.2086,14.3152,631.442,0.033484
+Angola,2021,Non-life,insurer,Fortaleza Seguros,gross_premium,AOA,8800.2931,13.9368,631.442,0.032599
+Angola,2021,Non-life,insurer,Global Seguros,gross_premium,AOA,6245.5494,9.8909,631.442,0.023135
+Angola,2021,Non-life,insurer,STAS Seguros,gross_premium,AOA,5341.6114,8.4594,631.442,0.019787
+Angola,2021,Non-life,insurer,A MUSE - A Mundial Seguros,gross_premium,AOA,4432.7001,7.02,631.442,0.01642
+Angola,2021,Non-life,insurer,Sol Seguros,gross_premium,AOA,2397.7352,3.7972,631.442,0.008882
+Angola,2021,Life,class,Life: death benefits (risk),gross_premium,AOA,7144.3162,11.3143,631.442,
+Angola,2021,Life,class,Other life,gross_premium,AOA,17.4326,0.0276,631.442,
+Angola,2021,Life,class,Not split by class,gross_premium,AOA,678.5682,1.0746,631.442,
+Angola,2021,Life,total,Total,gross_premium,AOA,7840.317,12.4165,631.442,
+Angola,2021,Life,insurer,Nossa Seguros,gross_premium,AOA,2064.4802,3.2695,631.442,0.263316
+Angola,2021,Life,insurer,ENSA Seguros de Angola,gross_premium,AOA,1234.4988,1.955,631.442,0.157455
+Angola,2021,Life,insurer,Fidelidade Angola (formerly Universal Seguros),gross_premium,AOA,1118.3613,1.7711,631.442,0.142642
+Angola,2021,Life,insurer,SanlamAllianz Angola (formerly Saham),gross_premium,AOA,1032.1133,1.6345,631.442,0.131642
+Angola,2021,Life,insurer,BIC Seguros,gross_premium,AOA,740.0,1.1719,631.442,0.094384
+Angola,2021,Life,insurer,Global Seguros,gross_premium,AOA,463.9464,0.7347,631.442,0.059174
+Angola,2021,Life,insurer,Sol Seguros,gross_premium,AOA,442.529,0.7008,631.442,0.056443
+Angola,2021,Life,insurer,Fortaleza Seguros,gross_premium,AOA,64.4465,0.1021,631.442,0.00822
+Angola,2021,Life,insurer,A MUSE - A Mundial Seguros,gross_premium,AOA,1.3733,0.0022,631.442,0.000175
+Angola,2021,Life,insurer,Protteja Seguros,gross_premium,AOA,0.0,0.0,631.442,0.0
+Angola,2021,Life,insurer,STAS Seguros,gross_premium,AOA,0.0,0.0,631.442,0.0
+Angola,2022,Non-life,class,Health (general and health insurers),gross_premium,AOA,120852.123,262.3983,460.5675,
+Angola,2022,Non-life,class,Oil and gas,gross_premium,AOA,47833.801,103.8584,460.5675,
+Angola,2022,Non-life,class,Motor,gross_premium,AOA,29318.88,63.6582,460.5675,
+Angola,2022,Non-life,class,Personal accident and workers' compensation,gross_premium,AOA,29106.11,63.1962,460.5675,
+Angola,2022,Non-life,class,Other damage to property,gross_premium,AOA,23487.44,50.9967,460.5675,
+Angola,2022,Non-life,class,Fire and property,gross_premium,AOA,11672.305,25.3433,460.5675,
+Angola,2022,Non-life,class,Other non-life,gross_premium,AOA,9799.091,21.2761,460.5675,
+Angola,2022,Non-life,class,Marine and aviation,gross_premium,AOA,7120.737,15.4608,460.5675,
+Angola,2022,Non-life,class,Liability,gross_premium,AOA,6693.362,14.5329,460.5675,
+Angola,2022,Non-life,class,Travel,gross_premium,AOA,1523.213,3.3073,460.5675,
+Angola,2022,Non-life,total,Total,gross_premium,AOA,287407.061,624.0281,460.5675,
+Angola,2022,Non-life,insurer,ENSA Seguros de Angola,gross_premium,AOA,95376.9946,207.0858,460.5675,0.331853
+Angola,2022,Non-life,insurer,Nossa Seguros,gross_premium,AOA,42117.1593,91.4462,460.5675,0.146542
+Angola,2022,Non-life,insurer,Fidelidade Angola (formerly Universal Seguros),gross_premium,AOA,34704.7276,75.3521,460.5675,0.120751
+Angola,2022,Non-life,insurer,SanlamAllianz Angola (formerly Saham),gross_premium,AOA,31625.1519,68.6656,460.5675,0.110036
+Angola,2022,Non-life,insurer,BIC Seguros,gross_premium,AOA,12166.0,26.4152,460.5675,0.04233
+Angola,2022,Non-life,insurer,Fortaleza Seguros,gross_premium,AOA,8811.6481,19.1322,460.5675,0.030659
+Angola,2022,Non-life,insurer,Protteja Seguros,gross_premium,AOA,8667.5646,18.8193,460.5675,0.030158
+Angola,2022,Non-life,insurer,STAS Seguros,gross_premium,AOA,8570.1411,18.6078,460.5675,0.029819
+Angola,2022,Non-life,insurer,Global Seguros,gross_premium,AOA,8468.3623,18.3868,460.5675,0.029465
+Angola,2022,Non-life,insurer,A MUSE - A Mundial Seguros,gross_premium,AOA,4364.5204,9.4764,460.5675,0.015186
+Angola,2022,Non-life,insurer,Sol Seguros,gross_premium,AOA,4085.1901,8.8699,460.5675,0.014214
+Angola,2022,Life,class,Life: death benefits (risk),gross_premium,AOA,24203.6541,52.5518,460.5675,
+Angola,2022,Life,class,Other life,gross_premium,AOA,628.1854,1.3639,460.5675,
+Angola,2022,Life,class,Not split by class,gross_premium,AOA,505.4645,1.0975,460.5675,
+Angola,2022,Life,total,Total,gross_premium,AOA,25337.304,55.0132,460.5675,
+Angola,2022,Life,insurer,A MUSE - A Mundial Seguros,gross_premium,AOA,14733.1138,31.989,460.5675,0.581479
+Angola,2022,Life,insurer,Nossa Seguros,gross_premium,AOA,3124.7421,6.7845,460.5675,0.123326
+Angola,2022,Life,insurer,SanlamAllianz Angola (formerly Saham),gross_premium,AOA,2494.7299,5.4166,460.5675,0.098461
+Angola,2022,Life,insurer,Fidelidade Angola (formerly Universal Seguros),gross_premium,AOA,2107.9158,4.5768,460.5675,0.083194
+Angola,2022,Life,insurer,BIC Seguros,gross_premium,AOA,959.0,2.0822,460.5675,0.037849
+Angola,2022,Life,insurer,ENSA Seguros de Angola,gross_premium,AOA,857.6539,1.8622,460.5675,0.033849
+Angola,2022,Life,insurer,Sol Seguros,gross_premium,AOA,374.1679,0.8124,460.5675,0.014767
+Angola,2022,Life,insurer,Global Seguros,gross_premium,AOA,100.4782,0.2182,460.5675,0.003966
+Angola,2022,Life,insurer,Fortaleza Seguros,gross_premium,AOA,60.2306,0.1308,460.5675,0.002377
+Angola,2022,Life,insurer,STAS Seguros,gross_premium,AOA,19.8072,0.043,460.5675,0.000782
+Angola,2022,Life,insurer,Protteja Seguros,gross_premium,AOA,0.0,0.0,460.5675,0.0
+Angola,2023,Non-life,class,Health (general and health insurers),gross_premium,AOA,123708.0,180.5903,685.0202,
+Angola,2023,Non-life,class,Oil and gas,gross_premium,AOA,62231.0,90.8455,685.0202,
+Angola,2023,Non-life,class,Motor,gross_premium,AOA,35416.0,51.7007,685.0202,
+Angola,2023,Non-life,class,Personal accident and workers' compensation,gross_premium,AOA,31736.0,46.3286,685.0202,
+Angola,2023,Non-life,class,Other damage to property,gross_premium,AOA,25858.0,37.7478,685.0202,
+Angola,2023,Non-life,class,Other non-life,gross_premium,AOA,21657.0,31.6151,685.0202,
+Angola,2023,Non-life,class,Fire and property,gross_premium,AOA,11763.0,17.1718,685.0202,
+Angola,2023,Non-life,class,Marine and aviation,gross_premium,AOA,9123.0,13.3179,685.0202,
+Angola,2023,Non-life,class,Liability,gross_premium,AOA,8659.0,12.6405,685.0202,
+Angola,2023,Non-life,class,Travel,gross_premium,AOA,1078.0,1.5737,685.0202,
+Angola,2023,Non-life,total,Total,gross_premium,AOA,331229.0,483.5317,685.0202,
+Angola,2023,Non-life,insurer,ENSA Seguros de Angola,gross_premium,AOA,95245.8164,139.0409,685.0202,0.287553
+Angola,2023,Non-life,insurer,Nossa Seguros,gross_premium,AOA,50336.8719,73.4823,685.0202,0.15197
+Angola,2023,Non-life,insurer,Fidelidade Angola (formerly Universal Seguros),gross_premium,AOA,44422.7702,64.8488,685.0202,0.134115
+Angola,2023,Non-life,insurer,SanlamAllianz Angola (formerly Saham),gross_premium,AOA,31555.7764,46.0655,685.0202,0.095269
+Angola,2023,Non-life,insurer,Aliança Seguros,gross_premium,AOA,17989.1648,26.2608,685.0202,0.05431
+Angola,2023,Non-life,insurer,BIC Seguros,gross_premium,AOA,13680.866,19.9715,685.0202,0.041303
+Angola,2023,Non-life,insurer,Global Seguros,gross_premium,AOA,10950.2566,15.9853,685.0202,0.033059
+Angola,2023,Non-life,insurer,Fortaleza Seguros,gross_premium,AOA,10822.1719,15.7983,685.0202,0.032673
+Angola,2023,Non-life,insurer,Protteja Seguros,gross_premium,AOA,9410.1466,13.737,685.0202,0.02841
+Angola,2023,Non-life,insurer,Prudencial Seguros,gross_premium,AOA,6193.9823,9.042,685.0202,0.0187
+Angola,2023,Non-life,insurer,Tranquilidade - Corporação Angolana de Seguros,gross_premium,AOA,5917.493,8.6384,685.0202,0.017865
+Angola,2023,Non-life,insurer,Sol Seguros,gross_premium,AOA,5417.2388,7.9081,685.0202,0.016355
+Angola,2023,Non-life,insurer,STAS Seguros,gross_premium,AOA,5302.0532,7.74,685.0202,0.016007
+Angola,2023,Non-life,insurer,Liberty & Trevo (Angola),gross_premium,AOA,5203.8652,7.5967,685.0202,0.015711
+Angola,2023,Non-life,insurer,A MUSE - A Mundial Seguros,gross_premium,AOA,4658.1693,6.8,685.0202,0.014063
+Angola,2023,Non-life,insurer,Viva Seguros,gross_premium,AOA,3937.8761,5.7486,685.0202,0.011889
+Angola,2023,Non-life,insurer,Giant Magic Seguros,gross_premium,AOA,3378.5358,4.932,685.0202,0.0102
+Angola,2023,Non-life,insurer,Confiança Seguros,gross_premium,AOA,2981.061,4.3518,685.0202,0.009
+Angola,2023,Non-life,insurer,UniSaúde Seguros,gross_premium,AOA,1258.6702,1.8374,685.0202,0.0038
+Angola,2023,Non-life,insurer,Providência Royal Seguros,gross_premium,AOA,894.3183,1.3055,685.0202,0.0027
+Angola,2023,Non-life,insurer,Super Seguros,gross_premium,AOA,728.7038,1.0638,685.0202,0.0022
+Angola,2023,Life,class,Life: death benefits (risk),gross_premium,AOA,48056.8125,70.1539,685.0202,
+Angola,2023,Life,class,Investment and savings,gross_premium,AOA,379.7153,0.5543,685.0202,
+Angola,2023,Life,class,Life: survival benefits,gross_premium,AOA,30.0609,0.0439,685.0202,
+Angola,2023,Life,class,Other life,gross_premium,AOA,0.0,0.0,685.0202,
+Angola,2023,Life,total,Total,gross_premium,AOA,48528.0,70.8417,685.0202,
+Angola,2023,Life,insurer,A MUSE - A Mundial Seguros,gross_premium,AOA,34195.5273,49.919,685.0202,0.704656
+Angola,2023,Life,insurer,Nossa Seguros,gross_premium,AOA,4015.9768,5.8626,685.0202,0.082756
+Angola,2023,Life,insurer,SanlamAllianz Angola (formerly Saham),gross_premium,AOA,3613.6233,5.2752,685.0202,0.074465
+Angola,2023,Life,insurer,Fidelidade Angola (formerly Universal Seguros),gross_premium,AOA,2275.8121,3.3223,685.0202,0.046897
+Angola,2023,Life,insurer,BIC Seguros,gross_premium,AOA,1450.3567,2.1172,685.0202,0.029887
+Angola,2023,Life,insurer,ENSA Seguros de Angola,gross_premium,AOA,951.4309,1.3889,685.0202,0.019606
+Angola,2023,Life,insurer,Sol Seguros,gross_premium,AOA,908.7531,1.3266,685.0202,0.018726
+Angola,2023,Life,insurer,Viva Seguros,gross_premium,AOA,478.9389,0.6992,685.0202,0.009869
+Angola,2023,Life,insurer,STAS Seguros,gross_premium,AOA,400.0342,0.584,685.0202,0.008243
+Angola,2023,Life,insurer,Fortaleza Seguros,gross_premium,AOA,61.1376,0.0892,685.0202,0.00126
+Angola,2023,Life,insurer,Global Seguros,gross_premium,AOA,48.9086,0.0714,685.0202,0.001008
+Angola,2023,Life,insurer,Tranquilidade - Corporação Angolana de Seguros,gross_premium,AOA,42.0029,0.0613,685.0202,0.000866
+Angola,2023,Life,insurer,Aliança Seguros,gross_premium,AOA,24.0865,0.0352,685.0202,0.000496
+Angola,2023,Life,insurer,Liberty & Trevo (Angola),gross_premium,AOA,0.0,0.0,685.0202,0.0
+Angola,2023,Life,insurer,Protteja Seguros,gross_premium,AOA,0.0,0.0,685.0202,0.0
+Angola,2024,Non-life,class,Health (general and health insurers),gross_premium,AOA,171843.0,197.5556,869.8462,
+Angola,2024,Non-life,class,Oil and gas,gross_premium,AOA,84270.0,96.8792,869.8462,
+Angola,2024,Non-life,class,Personal accident and workers' compensation,gross_premium,AOA,43338.0,49.8226,869.8462,
+Angola,2024,Non-life,class,Motor,gross_premium,AOA,40358.0,46.3967,869.8462,
+Angola,2024,Non-life,class,Other damage to property,gross_premium,AOA,37592.0,43.2168,869.8462,
+Angola,2024,Non-life,class,Other non-life,gross_premium,AOA,24864.0,28.5844,869.8462,
+Angola,2024,Non-life,class,Fire and property,gross_premium,AOA,18035.0,20.7336,869.8462,
+Angola,2024,Non-life,class,Marine and aviation,gross_premium,AOA,13952.0,16.0396,869.8462,
+Angola,2024,Non-life,class,Liability,gross_premium,AOA,10853.0,12.4769,869.8462,
+Angola,2024,Non-life,class,Travel,gross_premium,AOA,1490.0,1.7129,869.8462,
+Angola,2024,Non-life,total,Total,gross_premium,AOA,447156.0,514.0633,869.8462,
+Angola,2024,Non-life,insurer,ENSA Seguros de Angola,gross_premium,AOA,122565.8015,140.9051,869.8462,0.274101
+Angola,2024,Non-life,insurer,Nossa Seguros,gross_premium,AOA,71956.7451,82.7235,869.8462,0.160921
+Angola,2024,Non-life,insurer,Fidelidade Angola (formerly Universal Seguros),gross_premium,AOA,50816.0814,58.4196,869.8462,0.113643
+Angola,2024,Non-life,insurer,SanlamAllianz Angola (formerly Saham),gross_premium,AOA,40034.8171,46.0252,869.8462,0.089532
+Angola,2024,Non-life,insurer,Viva Seguros,gross_premium,AOA,28691.4556,32.9845,869.8462,0.064164
+Angola,2024,Non-life,insurer,Aliança Seguros,gross_premium,AOA,18567.7246,21.346,869.8462,0.041524
+Angola,2024,Non-life,insurer,BIC Seguros,gross_premium,AOA,15838.9542,18.2089,869.8462,0.035422
+Angola,2024,Non-life,insurer,Protteja Seguros,gross_premium,AOA,15168.3116,17.4379,869.8462,0.033922
+Angola,2024,Non-life,insurer,Fortaleza Seguros,gross_premium,AOA,13054.6183,15.008,869.8462,0.029195
+Angola,2024,Non-life,insurer,Global Seguros,gross_premium,AOA,9509.8486,10.9328,869.8462,0.021267
+Angola,2024,Non-life,insurer,Prudencial Seguros,gross_premium,AOA,8943.12,10.2813,869.8462,0.02
+Angola,2024,Non-life,insurer,A MUSE - A Mundial Seguros,gross_premium,AOA,8278.8889,9.5176,869.8462,0.018515
+Angola,2024,Non-life,insurer,Liberty & Trevo (Angola),gross_premium,AOA,8039.9159,9.2429,869.8462,0.01798
+Angola,2024,Non-life,insurer,Sol Seguros,gross_premium,AOA,7873.2795,9.0513,869.8462,0.017607
+Angola,2024,Non-life,insurer,STAS Seguros,gross_premium,AOA,6728.7233,7.7355,869.8462,0.015048
+Angola,2024,Non-life,insurer,Tranquilidade - Corporação Angolana de Seguros,gross_premium,AOA,5946.269,6.836,869.8462,0.013298
+Angola,2024,Non-life,insurer,Giant Magic Seguros,gross_premium,AOA,5365.872,6.1688,869.8462,0.012
+Angola,2024,Non-life,insurer,UniSaúde Seguros,gross_premium,AOA,4471.56,5.1406,869.8462,0.01
+Angola,2024,Non-life,insurer,Confiança Seguros,gross_premium,AOA,2235.78,2.5703,869.8462,0.005
+Angola,2024,Non-life,insurer,Super Seguros,gross_premium,AOA,894.312,1.0281,869.8462,0.002
+Angola,2024,Non-life,insurer,Providência Royal Seguros,gross_premium,AOA,447.156,0.5141,869.8462,0.001
+Angola,2024,Non-life,insurer,Prefira Seguros,gross_premium,AOA,0.0,0.0,869.8462,0.0
+Angola,2024,Life,class,Life: death benefits (risk),gross_premium,AOA,30710.8751,35.3061,869.8462,
+Angola,2024,Life,class,Investment and savings,gross_premium,AOA,315.4426,0.3626,869.8462,
+Angola,2024,Life,class,Life: survival benefits,gross_premium,AOA,46.0672,0.053,869.8462,
+Angola,2024,Life,total,Total,gross_premium,AOA,31033.0,35.6764,869.8462,
+Angola,2024,Life,insurer,A MUSE - A Mundial Seguros,gross_premium,AOA,14610.4468,16.7966,869.8462,0.470804
+Angola,2024,Life,insurer,Nossa Seguros,gross_premium,AOA,6086.431,6.9971,869.8462,0.196128
+Angola,2024,Life,insurer,SanlamAllianz Angola (formerly Saham),gross_premium,AOA,3814.4577,4.3852,869.8462,0.122916
+Angola,2024,Life,insurer,Fidelidade Angola (formerly Universal Seguros),gross_premium,AOA,2495.9515,2.8694,869.8462,0.080429
+Angola,2024,Life,insurer,BIC Seguros,gross_premium,AOA,1310.8925,1.507,869.8462,0.042242
+Angola,2024,Life,insurer,ENSA Seguros de Angola,gross_premium,AOA,1064.7387,1.2241,869.8462,0.03431
+Angola,2024,Life,insurer,Sol Seguros,gross_premium,AOA,809.9454,0.9311,869.8462,0.026099
+Angola,2024,Life,insurer,Viva Seguros,gross_premium,AOA,618.609,0.7112,869.8462,0.019934
+Angola,2024,Life,insurer,Tranquilidade - Corporação Angolana de Seguros,gross_premium,AOA,104.0523,0.1196,869.8462,0.003353
+Angola,2024,Life,insurer,Global Seguros,gross_premium,AOA,78.1719,0.0899,869.8462,0.002519
+Angola,2024,Life,insurer,Fortaleza Seguros,gross_premium,AOA,72.3684,0.0832,869.8462,0.002332
+Angola,2024,Life,insurer,Aliança Seguros,gross_premium,AOA,6.1579,0.0071,869.8462,0.000198
+Angola,2024,Life,insurer,STAS Seguros,gross_premium,AOA,0.1618,0.0002,869.8462,5e-06
+Angola,2024,Life,insurer,Confiança Seguros,gross_premium,AOA,0.1241,0.0001,869.8462,4e-06
+Angola,2024,Life,insurer,Liberty & Trevo (Angola),gross_premium,AOA,0.0,0.0,869.8462,0.0
+Angola,2024,Life,insurer,Prefira Seguros,gross_premium,AOA,0.0,0.0,869.8462,0.0
+Angola,2024,Life,insurer,Protteja Seguros,gross_premium,AOA,0.0,0.0,869.8462,0.0
+Angola,2025,Non-life,class,Health (general and health insurers),gross_premium,AOA,208373.0,228.4809,911.993,
+Angola,2025,Non-life,class,Oil and gas,gross_premium,AOA,106094.0,116.332,911.993,
+Angola,2025,Non-life,class,Personal accident and workers' compensation,gross_premium,AOA,49033.0,53.7647,911.993,
+Angola,2025,Non-life,class,Motor,gross_premium,AOA,45658.0,50.064,911.993,
+Angola,2025,Non-life,class,Other damage to property,gross_premium,AOA,35323.0,38.7317,911.993,
+Angola,2025,Non-life,class,Other non-life,gross_premium,AOA,33306.0,36.52,911.993,
+Angola,2025,Non-life,class,Fire and property,gross_premium,AOA,22824.0,25.0265,911.993,
+Angola,2025,Non-life,class,Marine and aviation,gross_premium,AOA,18962.0,20.7918,911.993,
+Angola,2025,Non-life,class,Liability,gross_premium,AOA,11912.0,13.0615,911.993,
+Angola,2025,Non-life,class,Travel,gross_premium,AOA,1430.0,1.568,911.993,
+Angola,2025,Non-life,total,Total,gross_premium,AOA,532915.0,584.3411,911.993,
+Angola,2025,Non-life,insurer,ENSA Seguros de Angola,gross_premium,AOA,153210.3377,167.9951,911.993,0.287495
+Angola,2025,Non-life,insurer,Nossa Seguros,gross_premium,AOA,95938.1303,105.1961,911.993,0.180025
+Angola,2025,Non-life,insurer,SanlamAllianz Angola (formerly Saham),gross_premium,AOA,49386.6787,54.1525,911.993,0.092673
+Angola,2025,Non-life,insurer,Fidelidade Angola (formerly Universal Seguros),gross_premium,AOA,49277.0823,54.0323,911.993,0.092467
+Angola,2025,Non-life,insurer,Viva Seguros,gross_premium,AOA,34936.3902,38.3077,911.993,0.065557
+Angola,2025,Non-life,insurer,Protteja Seguros,gross_premium,AOA,21539.7248,23.6183,911.993,0.040419
+Angola,2025,Non-life,insurer,Fortaleza Seguros,gross_premium,AOA,18816.7579,20.6326,911.993,0.035309
+Angola,2025,Non-life,insurer,BIC Seguros,gross_premium,AOA,18730.7549,20.5383,911.993,0.035148
+Angola,2025,Non-life,insurer,Aliança Seguros,gross_premium,AOA,18425.4372,20.2035,911.993,0.034575
+Angola,2025,Non-life,insurer,Prudencial Seguros,gross_premium,AOA,12203.7535,13.3814,911.993,0.0229
+Angola,2025,Non-life,insurer,Tranquilidade - Corporação Angolana de Seguros,gross_premium,AOA,11905.805,13.0547,911.993,0.022341
+Angola,2025,Non-life,insurer,A MUSE - A Mundial Seguros,gross_premium,AOA,11619.2552,12.7405,911.993,0.021803
+Angola,2025,Non-life,insurer,Liberty & Trevo (Angola),gross_premium,AOA,9251.9688,10.1448,911.993,0.017361
+Angola,2025,Non-life,insurer,Sol Seguros,gross_premium,AOA,9053.7402,9.9274,911.993,0.016989
+Angola,2025,Non-life,insurer,UniSaúde Seguros,gross_premium,AOA,7993.725,8.7651,911.993,0.015
+Angola,2025,Non-life,insurer,STAS Seguros,gross_premium,AOA,7768.591,8.5183,911.993,0.014578
+Angola,2025,Non-life,insurer,Giant Magic Seguros,gross_premium,AOA,5329.15,5.8434,911.993,0.01
+Angola,2025,Non-life,insurer,Confiança Seguros,gross_premium,AOA,4796.235,5.2591,911.993,0.009
+Angola,2025,Non-life,insurer,Super Seguros,gross_premium,AOA,2131.66,2.3374,911.993,0.004
+Angola,2025,Non-life,insurer,Prefira Seguros,gross_premium,AOA,366.4895,0.4019,911.993,0.000688
+Angola,2025,Life,class,Life: death benefits (risk),gross_premium,AOA,45824.3509,50.2464,911.993,
+Angola,2025,Life,class,Investment and savings,gross_premium,AOA,230.7537,0.253,911.993,
+Angola,2025,Life,class,Life: survival benefits,gross_premium,AOA,55.176,0.0605,911.993,
+Angola,2025,Life,class,Difference from the printed total,gross_premium,AOA,-564.2806,-0.6187,911.993,
+Angola,2025,Life,total,Total,gross_premium,AOA,45546.0,49.9412,911.993,
+Angola,2025,Life,insurer,Nossa Seguros,gross_premium,AOA,20164.9663,22.1109,911.993,0.442738
+Angola,2025,Life,insurer,A MUSE - A Mundial Seguros,gross_premium,AOA,14350.5075,15.7353,911.993,0.315077
+Angola,2025,Life,insurer,SanlamAllianz Angola (formerly Saham),gross_premium,AOA,4707.7619,5.1621,911.993,0.103363
+Angola,2025,Life,insurer,Fidelidade Angola (formerly Universal Seguros),gross_premium,AOA,3149.0868,3.453,911.993,0.069141
+Angola,2025,Life,insurer,ENSA Seguros de Angola,gross_premium,AOA,1568.9668,1.7204,911.993,0.034448
+Angola,2025,Life,insurer,BIC Seguros,gross_premium,AOA,988.6474,1.0841,911.993,0.021707
+Angola,2025,Life,insurer,Viva Seguros,gross_premium,AOA,498.6935,0.5468,911.993,0.010949
+Angola,2025,Life,insurer,Sol Seguros,gross_premium,AOA,488.3607,0.5355,911.993,0.010722
+Angola,2025,Life,insurer,Fortaleza Seguros,gross_premium,AOA,129.7715,0.1423,911.993,0.002849
+Angola,2025,Life,insurer,Aliança Seguros,gross_premium,AOA,33.5247,0.0368,911.993,0.000736
+Angola,2025,Life,insurer,Tranquilidade - Corporação Angolana de Seguros,gross_premium,AOA,29.6657,0.0325,911.993,0.000651
+Angola,2025,Life,insurer,Prefira Seguros,gross_premium,AOA,0.3277,0.0004,911.993,7e-06
+Angola,2025,Life,insurer,STAS Seguros,gross_premium,AOA,0.0,0.0,911.993,0.0
+Angola,2025,Life,insurer,Liberty & Trevo (Angola),gross_premium,AOA,0.0,0.0,911.993,0.0
+Angola,2025,Life,insurer,Protteja Seguros,gross_premium,AOA,0.0,0.0,911.993,0.0
