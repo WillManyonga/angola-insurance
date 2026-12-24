@@ -1,6 +1,6 @@
 # Angola: insurance market profile, 2025
 
-Built from ARSEG's published market reports. Every other year, with the same tables, is on the explorer's **Country profile** page: 
+Built from ARSEG's published market reports. Every other year, with the same tables, is on the explorer's **Country profile** page: https://claude.ai/artifact/3tPHbMhL5x6E7hvjkLS7sy
 
 ## Main indicators
 

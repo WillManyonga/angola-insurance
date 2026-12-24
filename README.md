@@ -8,7 +8,7 @@ It follows the method of the Kenya repository: every figure traces to its report
 the printed totals, and every printed name maps to one stable id. The code and output schema are shared with
 `uganda-insurance`, `tanzania-insurance` and `botswana-insurance`, so the outputs can be stacked (`docs/schema.md`).
 
-**Country profile:** [COUNTRY_PROFILE.md](COUNTRY_PROFILE.md) has the main indicators, premium by class and every insurer's premium for the latest two years, in local currency and US dollars. The explorer's Country profile page shows the same for every year, and `data/processed/country_profile.csv` holds the table. Rebuild with `python tools/country_profile.py`.
+**Country profile:** [COUNTRY_PROFILE.md](COUNTRY_PROFILE.md) has the main indicators, premium by class and every insurer's premium for the latest two years, in local currency and US dollars. The [explorer](https://claude.ai/artifact/3tPHbMhL5x6E7hvjkLS7sy)'s Country profile page shows the same for every year, and `data/processed/country_profile.csv` holds the table. Rebuild with `python tools/country_profile.py`.
 
 ## What is in it
 
